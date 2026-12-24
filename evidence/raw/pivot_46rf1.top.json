@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nersi.46rf1.top"
+        },
+        "page": {
+          "url": "nersi.46rf1.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nersi.46rf1.top",
+        "apexDomain": "46rf1.top",
+        "time": "2026-12-03T08:09:36.470Z",
+        "uuid": "01a23af3-85e4-7138-95fd-b6c19c33e2a7",
+        "url": "https://nersi.46rf1.top/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 2,
+        "dataLength": 377703,
+        "encodedDataLength": 252703,
+        "requests": 33
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 191,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.46rf1.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 14,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-19T05:50:27.000Z",
+        "domain": "nersi.46rf1.top",
+        "apexDomain": "46rf1.top",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23af3-85e4-7138-95fd-b6c19c33e2a7",
+      "_score": null,
+      "sort": [
+        1796285376470,
+        "01a23af3-85e4-7138-95fd-b6c19c33e2a7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23af3-85e4-7138-95fd-b6c19c33e2a7/",
+      "screenshot": "https://urlscan.io/screenshots/01a23af3-85e4-7138-95fd-b6c19c33e2a7.png"
+    }
+  ],
+  "total": 1,
+  "took": 1973,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

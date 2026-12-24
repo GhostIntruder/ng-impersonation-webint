@@ -1,0 +1,587 @@
+[
+  {
+    "label": "dns_a_e-verifyid.co.za.nfsp.ng",
+    "source_url": "https://dns.google/resolve?name=e-verifyid.co.za.nfsp.ng&type=A",
+    "collected_utc": "2026-12-24T12:31:39+00:00",
+    "http_status": 200,
+    "bytes": 284,
+    "sha256": "6b8f43a8ade9f5a616fd1b2f27e7276bb8c896ff4bed4e6977978450c56aee81",
+    "local_path": "evidence/raw/dns_a_e-verifyid.co.za.nfsp.ng.json"
+  },
+  {
+    "label": "dns_a_end-of-year.xmassupport.online",
+    "source_url": "https://dns.google/resolve?name=end-of-year.xmassupport.online&type=A",
+    "collected_utc": "2026-12-24T12:38:21+00:00",
+    "http_status": 200,
+    "bytes": 352,
+    "sha256": "a9eb14bd178ca2c5af38d56fd2334c6a91f9f5944ef48152e77d1c2d5365879f",
+    "local_path": "evidence/raw/dns_a_end-of-year.xmassupport.online.json"
+  },
+  {
+    "label": "dns_a_fg-50k-cash.github.io",
+    "source_url": "https://dns.google/resolve?name=fg-50k-cash.github.io&type=A",
+    "collected_utc": "2026-12-24T12:38:20+00:00",
+    "http_status": 200,
+    "bytes": 488,
+    "sha256": "aa252fc61a579a8bdc15097a8eab86cc42b311621301608848b5897c99019078",
+    "local_path": "evidence/raw/dns_a_fg-50k-cash.github.io.json"
+  },
+  {
+    "label": "dns_a_fg-nersi-batch-50k-transfer.blogspot.com",
+    "source_url": "https://dns.google/resolve?name=fg-nersi-batch-50k-transfer.blogspot.com&type=A",
+    "collected_utc": "2026-12-24T12:31:39+00:00",
+    "http_status": 200,
+    "bytes": 395,
+    "sha256": "479d9e04bf85de3acdd589c48a57c49c23d7b51ff407ba232589f47159751487",
+    "local_path": "evidence/raw/dns_a_fg-nersi-batch-50k-transfer.blogspot.com.json"
+  },
+  {
+    "label": "dns_a_fg-nersi.pages.dev",
+    "source_url": "https://dns.google/resolve?name=fg-nersi.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:40+00:00",
+    "http_status": 200,
+    "bytes": 299,
+    "sha256": "d9f38be9fa97ba0c334238c030db79d693b1c146a5bde5df8e1b995e20c16d43",
+    "local_path": "evidence/raw/dns_a_fg-nersi.pages.dev.json"
+  },
+  {
+    "label": "dns_a_fgn-nersi.pages.dev",
+    "source_url": "https://dns.google/resolve?name=fgn-nersi.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:41+00:00",
+    "http_status": 200,
+    "bytes": 320,
+    "sha256": "c52f0e2a2853dafcf82ddc5bd431c772e0c39512b056d8af65bbf5204e365142",
+    "local_path": "evidence/raw/dns_a_fgn-nersi.pages.dev.json"
+  },
+  {
+    "label": "dns_a_getlnk.site",
+    "source_url": "https://dns.google/resolve?name=getlnk.site&type=A",
+    "collected_utc": "2026-12-24T12:31:41+00:00",
+    "http_status": 200,
+    "bytes": 298,
+    "sha256": "87fffd8e18a70ebdb32d84ade19d602a300fb4f6f792c9d07ff7959ebc3c75de",
+    "local_path": "evidence/raw/dns_a_getlnk.site.json"
+  },
+  {
+    "label": "dns_a_ime-wq.github.io",
+    "source_url": "https://dns.google/resolve?name=ime-wq.github.io&type=A",
+    "collected_utc": "2026-12-24T12:31:42+00:00",
+    "http_status": 200,
+    "bytes": 465,
+    "sha256": "7a38c9cf5844d279fd3a7d7cd229de3449ebff59e0b34b9435a719a73372de7d",
+    "local_path": "evidence/raw/dns_a_ime-wq.github.io.json"
+  },
+  {
+    "label": "dns_a_nersi-50k-2.pages.dev",
+    "source_url": "https://dns.google/resolve?name=nersi-50k-2.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:42+00:00",
+    "http_status": 200,
+    "bytes": 324,
+    "sha256": "07a7520103907e248ba92ea70fcbcc1574869c81fe2b60ac389e55ecbf477300",
+    "local_path": "evidence/raw/dns_a_nersi-50k-2.pages.dev.json"
+  },
+  {
+    "label": "dns_a_nersi-50k.pages.dev",
+    "source_url": "https://dns.google/resolve?name=nersi-50k.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:43+00:00",
+    "http_status": 200,
+    "bytes": 299,
+    "sha256": "9a5234553eb6a2a509cc071a3a1ac5c64fe2070df6c238e6f763e7bd8ae255bd",
+    "local_path": "evidence/raw/dns_a_nersi-50k.pages.dev.json"
+  },
+  {
+    "label": "dns_a_nersi-ai.com",
+    "source_url": "https://dns.google/resolve?name=nersi-ai.com&type=A",
+    "collected_utc": "2026-12-24T12:31:43+00:00",
+    "http_status": 200,
+    "bytes": 296,
+    "sha256": "757a2d5f57c1a70ab64998a4d8aaba593ce6c824497697a39b3eb1688d504632",
+    "local_path": "evidence/raw/dns_a_nersi-ai.com.json"
+  },
+  {
+    "label": "dns_a_nersi-batch-2.pages.dev",
+    "source_url": "https://dns.google/resolve?name=nersi-batch-2.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:44+00:00",
+    "http_status": 200,
+    "bytes": 332,
+    "sha256": "76cf816e0829b6430bbda53caf6ff8b7125a323b23bb46a03f5ed4aef036d589",
+    "local_path": "evidence/raw/dns_a_nersi-batch-2.pages.dev.json"
+  },
+  {
+    "label": "dns_a_nersi-fg-transfer.blogspot.com",
+    "source_url": "https://dns.google/resolve?name=nersi-fg-transfer.blogspot.com&type=A",
+    "collected_utc": "2026-12-24T12:31:45+00:00",
+    "http_status": 200,
+    "bytes": 375,
+    "sha256": "b03b414b74738ff72ecd0ee75c52305e81bca2fb4ecb4bbcb03dedb33b07e2bf",
+    "local_path": "evidence/raw/dns_a_nersi-fg-transfer.blogspot.com.json"
+  },
+  {
+    "label": "dns_a_nersi-nig.pages.dev",
+    "source_url": "https://dns.google/resolve?name=nersi-nig.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:45+00:00",
+    "http_status": 200,
+    "bytes": 319,
+    "sha256": "10cf156ba6c824264a797ec5cf34ae669ac20a058efb7d8c2f3184aa1bb146c6",
+    "local_path": "evidence/raw/dns_a_nersi-nig.pages.dev.json"
+  },
+  {
+    "label": "dns_a_nersi.1r25.xyz",
+    "source_url": "https://dns.google/resolve?name=nersi.1r25.xyz&type=A",
+    "collected_utc": "2026-12-24T12:31:46+00:00",
+    "http_status": 200,
+    "bytes": 306,
+    "sha256": "7049c16ab485056a5cc068c915850882919a45e171658fbce3900c2ec4d78be2",
+    "local_path": "evidence/raw/dns_a_nersi.1r25.xyz.json"
+  },
+  {
+    "label": "dns_a_nersi.46rf1.top",
+    "source_url": "https://dns.google/resolve?name=nersi.46rf1.top&type=A",
+    "collected_utc": "2026-12-24T12:31:46+00:00",
+    "http_status": 200,
+    "bytes": 303,
+    "sha256": "cfb008e7ee052f136c3e30bf4a7840a57083a37b346735f93153f4c514e6588b",
+    "local_path": "evidence/raw/dns_a_nersi.46rf1.top.json"
+  },
+  {
+    "label": "dns_a_nersi.h5page.xyz",
+    "source_url": "https://dns.google/resolve?name=nersi.h5page.xyz&type=A",
+    "collected_utc": "2026-12-24T12:31:47+00:00",
+    "http_status": 200,
+    "bytes": 310,
+    "sha256": "9af883ad98ee1b3d33b5fb71ca7fdfa63848dc488d726c299aa20f05add5c0e6",
+    "local_path": "evidence/raw/dns_a_nersi.h5page.xyz.json"
+  },
+  {
+    "label": "dns_a_nersi.hjxgb.top",
+    "source_url": "https://dns.google/resolve?name=nersi.hjxgb.top&type=A",
+    "collected_utc": "2026-12-24T12:31:47+00:00",
+    "http_status": 200,
+    "bytes": 286,
+    "sha256": "bdb79069f03e38bf6212fc444992cb458c0143adc2320afb85f4ae2a7fd2af6d",
+    "local_path": "evidence/raw/dns_a_nersi.hjxgb.top.json"
+  },
+  {
+    "label": "dns_a_nersi.pages.dev",
+    "source_url": "https://dns.google/resolve?name=nersi.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:48+00:00",
+    "http_status": 200,
+    "bytes": 308,
+    "sha256": "5ea7d8ea67dc440e819d159e73183d1c0a034cd5bdf85c4cdf2b73ca6fc1842d",
+    "local_path": "evidence/raw/dns_a_nersi.pages.dev.json"
+  },
+  {
+    "label": "dns_a_online-nersi-fg-50k.blogspot.com",
+    "source_url": "https://dns.google/resolve?name=online-nersi-fg-50k.blogspot.com&type=A",
+    "collected_utc": "2026-12-24T12:31:49+00:00",
+    "http_status": 200,
+    "bytes": 379,
+    "sha256": "bbdf13900e2541f1d831d517c3aef813b4139422250cf999ec3a403a03d67570",
+    "local_path": "evidence/raw/dns_a_online-nersi-fg-50k.blogspot.com.json"
+  },
+  {
+    "label": "dns_a_opaycashrelief.pages.dev",
+    "source_url": "https://dns.google/resolve?name=opaycashrelief.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:49+00:00",
+    "http_status": 200,
+    "bytes": 305,
+    "sha256": "c90dd81aa8ff6aa606f9e2d2e0291c7a7e8c792d8a6e430b542895a4dff057f3",
+    "local_path": "evidence/raw/dns_a_opaycashrelief.pages.dev.json"
+  },
+  {
+    "label": "dns_a_opayrelief.967f.xyz",
+    "source_url": "https://dns.google/resolve?name=opayrelief.967f.xyz&type=A",
+    "collected_utc": "2026-12-24T12:31:50+00:00",
+    "http_status": 200,
+    "bytes": 319,
+    "sha256": "bd1220896c7fc6f72f77c45e10cc8b75ae56228894ca28dacfd73a2aa46d80c7",
+    "local_path": "evidence/raw/dns_a_opayrelief.967f.xyz.json"
+  },
+  {
+    "label": "dns_a_opayrelieffund.pages.dev",
+    "source_url": "https://dns.google/resolve?name=opayrelieffund.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:31:50+00:00",
+    "http_status": 200,
+    "bytes": 303,
+    "sha256": "eb63b42389d09a20b6f654e04f12859961679448510e551ee6f9323bb601ba8f",
+    "local_path": "evidence/raw/dns_a_opayrelieffund.pages.dev.json"
+  },
+  {
+    "label": "dns_a_opayreliefnig.pages.dev",
+    "source_url": "https://dns.google/resolve?name=opayreliefnig.pages.dev&type=A",
+    "collected_utc": "2026-12-24T12:38:20+00:00",
+    "http_status": 200,
+    "bytes": 302,
+    "sha256": "e9b35c887e4dc34f5a3db7be59bf21946af341519e064b7ce7ebcdf5f54aea0d",
+    "local_path": "evidence/raw/dns_a_opayreliefnig.pages.dev.json"
+  },
+  {
+    "label": "dns_a_rehx01.github.io",
+    "source_url": "https://dns.google/resolve?name=rehx01.github.io&type=A",
+    "collected_utc": "2026-12-24T12:31:51+00:00",
+    "http_status": 200,
+    "bytes": 462,
+    "sha256": "74cfe0ac917c444cf279f0b775f3700e02d4a6940da01dc5c271a17f05779d03",
+    "local_path": "evidence/raw/dns_a_rehx01.github.io.json"
+  },
+  {
+    "label": "dns_a_texy3.github.io",
+    "source_url": "https://dns.google/resolve?name=texy3.github.io&type=A",
+    "collected_utc": "2026-12-24T12:31:52+00:00",
+    "http_status": 200,
+    "bytes": 467,
+    "sha256": "8862f2587638f18902c7465f680a77f09b8fddec30da65785d215fba266f0a94",
+    "local_path": "evidence/raw/dns_a_texy3.github.io.json"
+  },
+  {
+    "label": "dns_a_truly1-iure21.cfd",
+    "source_url": "https://dns.google/resolve?name=truly1-iure21.cfd&type=A",
+    "collected_utc": "2026-12-24T12:31:52+00:00",
+    "http_status": 200,
+    "bytes": 297,
+    "sha256": "414d24fd17c73e0184b45ffecbe6ebb858bc5a25849f9bf1d7a04b21dd9a0a48",
+    "local_path": "evidence/raw/dns_a_truly1-iure21.cfd.json"
+  },
+  {
+    "label": "dns_a_truly2-ullam26.cfd",
+    "source_url": "https://dns.google/resolve?name=truly2-ullam26.cfd&type=A",
+    "collected_utc": "2026-12-24T12:31:53+00:00",
+    "http_status": 200,
+    "bytes": 314,
+    "sha256": "3c39b461403a2f52341f1f1ae26f5d403d84cdebcd4a691d6163d94a145c5771",
+    "local_path": "evidence/raw/dns_a_truly2-ullam26.cfd.json"
+  },
+  {
+    "label": "dns_a_txt-web333.github.io",
+    "source_url": "https://dns.google/resolve?name=txt-web333.github.io&type=A",
+    "collected_utc": "2026-12-24T12:31:53+00:00",
+    "http_status": 200,
+    "bytes": 443,
+    "sha256": "c128c13c4eaaac3538b73e843cc884b17f1a8dd9e0e35f2d9b8eb84d1e31e14b",
+    "local_path": "evidence/raw/dns_a_txt-web333.github.io.json"
+  },
+  {
+    "label": "dns_a_www.relief.elite-claim.space.link-trim.com",
+    "source_url": "https://dns.google/resolve?name=www.relief.elite-claim.space.link-trim.com&type=A",
+    "collected_utc": "2026-12-24T12:48:10+00:00",
+    "http_status": 200,
+    "bytes": 318,
+    "sha256": "447923979135d424face87c5776f0b4af0f1bc6d8ba659631df6dd7d89969db6",
+    "local_path": "evidence/raw/dns_a_www.relief.elite-claim.space.link-trim.com.json"
+  },
+  {
+    "label": "gh_repo_txt-web333_fg",
+    "source_url": "https://api.github.com/repos/txt-web333/fg",
+    "collected_utc": "2026-12-24T12:31:57+00:00",
+    "http_status": 200,
+    "bytes": 4809,
+    "sha256": "99d8f69dd12a7e249d87de256e313ec61a854ed34e52fa911d44872f4254c19b",
+    "local_path": "evidence/raw/gh_repo_txt-web333_fg.json"
+  },
+  {
+    "label": "gh_user_ime-wq",
+    "source_url": "https://api.github.com/users/ime-wq",
+    "collected_utc": "2026-12-24T12:31:54+00:00",
+    "http_status": 200,
+    "bytes": 1154,
+    "sha256": "283ee43ba3af66c0c058043710a7fc675c11dd120af73f711baa6b9409567137",
+    "local_path": "evidence/raw/gh_user_ime-wq.json"
+  },
+  {
+    "label": "gh_user_txt-web333",
+    "source_url": "https://api.github.com/users/txt-web333",
+    "collected_utc": "2026-12-24T12:38:01+00:00",
+    "http_status": 200,
+    "bytes": 1202,
+    "sha256": "eedb0680397e9472567876dec31ba9f3833b5f8489fced685da8f2b0c049c4f5",
+    "local_path": "evidence/raw/gh_user_txt-web333.json"
+  },
+  {
+    "label": "pivot_1r25.xyz",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3A1r25.xyz&size=50",
+    "collected_utc": "2026-12-24T12:31:08+00:00",
+    "http_status": 200,
+    "bytes": 3339,
+    "sha256": "9a8a0c6dfe094b2aaf4dbe23981cc163b40c370b6bb3a1cc538d55baf15f3760",
+    "local_path": "evidence/raw/pivot_1r25.xyz.json"
+  },
+  {
+    "label": "pivot_46rf1.top",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3A46rf1.top&size=50",
+    "collected_utc": "2026-12-24T12:31:09+00:00",
+    "http_status": 200,
+    "bytes": 1807,
+    "sha256": "3e97d11b4b528555e480327c0bc126923b78e584b5176af785e777398b44b7bb",
+    "local_path": "evidence/raw/pivot_46rf1.top.json"
+  },
+  {
+    "label": "pivot_967f.xyz",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3A967f.xyz&size=50",
+    "collected_utc": "2026-12-24T12:31:06+00:00",
+    "http_status": 200,
+    "bytes": 3480,
+    "sha256": "51e067b0c58733b6dcaa56a4f5cf92b9b9bc96feda09f9f43d6c0cb744518880",
+    "local_path": "evidence/raw/pivot_967f.xyz.json"
+  },
+  {
+    "label": "pivot_batch_b_disburse",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.title%3A%22DISBURSEMENT%20%28Batch%22%20OR%20page.title%3A%22DECEMBER%20DISBURSEMENT%22&size=50",
+    "collected_utc": "2026-12-24T12:31:21+00:00",
+    "http_status": 200,
+    "bytes": 10796,
+    "sha256": "5529f19363a01d5e55de9a78926d9a801e2eb8163abeea23b5fa199eca96b04b",
+    "local_path": "evidence/raw/pivot_batch_b_disburse.json"
+  },
+  {
+    "label": "pivot_fg_50000",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.title%3A%2250%2C000%22%20AND%20%28page.title%3A%22DISBURSEMENT%22%20OR%20page.title%3A%22Palliative%22%20OR%20page.title%3A%22Relief%22%29&size=50",
+    "collected_utc": "2026-12-24T12:31:20+00:00",
+    "http_status": 200,
+    "bytes": 87240,
+    "sha256": "4ea12fa1daae9a8bd48f9528e4f1078f917ad3fe825dd865936f41036b787816",
+    "local_path": "evidence/raw/pivot_fg_50000.json"
+  },
+  {
+    "label": "pivot_fg_50k_cash",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Afg-50k-cash.github.io&size=25",
+    "collected_utc": "2026-12-24T12:38:08+00:00",
+    "http_status": 200,
+    "bytes": 7206,
+    "sha256": "007b34dc725b6050311399bb4b882dd347b01f8f35500834b952712dd2a87d04",
+    "local_path": "evidence/raw/pivot_fg_50k_cash.json"
+  },
+  {
+    "label": "pivot_getlnk.site",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Agetlnk.site&size=50",
+    "collected_utc": "2026-12-24T12:31:15+00:00",
+    "http_status": 200,
+    "bytes": 10342,
+    "sha256": "3f517748c6f3c42e6bb492c67faffb952002cc488cfbb144491cb62d3d9f8975",
+    "local_path": "evidence/raw/pivot_getlnk.site.json"
+  },
+  {
+    "label": "pivot_h5page.xyz",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Ah5page.xyz&size=50",
+    "collected_utc": "2026-12-24T12:31:12+00:00",
+    "http_status": 200,
+    "bytes": 3343,
+    "sha256": "30bd99cd5a6bf686cd378f360b1782b733934382ad1d5790248ca02a4eba821b",
+    "local_path": "evidence/raw/pivot_h5page.xyz.json"
+  },
+  {
+    "label": "pivot_hjxgb.top",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Ahjxgb.top&size=50",
+    "collected_utc": "2026-12-24T12:31:14+00:00",
+    "http_status": 200,
+    "bytes": 1730,
+    "sha256": "3023bbc6f7bc6a8900361eca08fe55d4a739be615728cf2f4f21d16927307d91",
+    "local_path": "evidence/raw/pivot_hjxgb.top.json"
+  },
+  {
+    "label": "pivot_moniepoint_relief",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.title%3A%22Moniepoint%22%20AND%20%28page.title%3A%22Relief%22%20OR%20page.title%3A%2250%2C000%22%20OR%20page.title%3A%22Grant%22%20OR%20page.title%3A%22Bonus%22%29&size=50",
+    "collected_utc": "2026-12-24T12:31:17+00:00",
+    "http_status": 200,
+    "bytes": 100,
+    "sha256": "7e78711fa8493b897807d0e52f846be6e3f450b1c66cc21e5520707e1b08dcfd",
+    "local_path": "evidence/raw/pivot_moniepoint_relief.json"
+  },
+  {
+    "label": "pivot_opay_relief",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.title%3A%22OPay%22%20AND%20%28page.title%3A%22Relief%22%20OR%20page.title%3A%2250%2C000%22%20OR%20page.title%3A%22Grant%22%29&size=50",
+    "collected_utc": "2026-12-24T12:31:16+00:00",
+    "http_status": 200,
+    "bytes": 34964,
+    "sha256": "07bcd6e0653f871d3ee2407e041c8a7d5974b9f0708ad5621d3d3d7dc7959d0e",
+    "local_path": "evidence/raw/pivot_opay_relief.json"
+  },
+  {
+    "label": "pivot_opayreliefnig",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Aopayreliefnig.pages.dev&size=25",
+    "collected_utc": "2026-12-24T12:38:09+00:00",
+    "http_status": 200,
+    "bytes": 7001,
+    "sha256": "8bca4895c1f4635d1050dc86a4e26f40023cdf602b9888957dd083dc6c3d2857",
+    "local_path": "evidence/raw/pivot_opayreliefnig.json"
+  },
+  {
+    "label": "pivot_palmpay_relief",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.title%3A%22PalmPay%22%20AND%20%28page.title%3A%22Relief%22%20OR%20page.title%3A%2250%2C000%22%20OR%20page.title%3A%22Grant%22%20OR%20page.title%3A%22Bonus%22%29&size=50",
+    "collected_utc": "2026-12-24T12:31:18+00:00",
+    "http_status": 200,
+    "bytes": 99,
+    "sha256": "57acdba916fd21e336f9b918b5daf85599cfbead94e528238ef2e605aaaa5adf",
+    "local_path": "evidence/raw/pivot_palmpay_relief.json"
+  },
+  {
+    "label": "pivot_xmassupport",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Axmassupport.online&size=25",
+    "collected_utc": "2026-12-24T12:38:08+00:00",
+    "http_status": 200,
+    "bytes": 1918,
+    "sha256": "b20fd67164eaa5bdea3f82937f7f6c3080749f24c0cc4f9f4e899ca1c5f6e500",
+    "local_path": "evidence/raw/pivot_xmassupport.json"
+  },
+  {
+    "label": "rdap_domain_1r25.xyz",
+    "source_url": "https://rdap.org/domain/1r25.xyz",
+    "collected_utc": "2026-12-24T12:31:25+00:00",
+    "http_status": 200,
+    "bytes": 4689,
+    "sha256": "942bce66ce95daf053e4d091f737bca8c3ee306c58ce4c42a50ac747358cb057",
+    "local_path": "evidence/raw/rdap_domain_1r25.xyz.json"
+  },
+  {
+    "label": "rdap_domain_46rf1.top",
+    "source_url": "https://rdap.org/domain/46rf1.top",
+    "collected_utc": "2026-12-24T12:31:26+00:00",
+    "http_status": 200,
+    "bytes": 8543,
+    "sha256": "6d4b125e7d132762704326b8c6f829900bf89eadf9052a4a3dfa9b4de5070247",
+    "local_path": "evidence/raw/rdap_domain_46rf1.top.json"
+  },
+  {
+    "label": "rdap_domain_967f.xyz",
+    "source_url": "https://rdap.org/domain/967f.xyz",
+    "collected_utc": "2026-12-24T12:31:23+00:00",
+    "http_status": 200,
+    "bytes": 4605,
+    "sha256": "dc71de7a4bf69f96085ce03d556722dbf9b62809525a62bad4702a5564fdf47d",
+    "local_path": "evidence/raw/rdap_domain_967f.xyz.json"
+  },
+  {
+    "label": "rdap_domain_getlnk.site",
+    "source_url": "https://rdap.org/domain/getlnk.site",
+    "collected_utc": "2026-12-24T12:31:31+00:00",
+    "http_status": 200,
+    "bytes": 5162,
+    "sha256": "f3c2a07b0b5021ac0004454a533f509d7928ba391b82871c6e9b5fab45c01b14",
+    "local_path": "evidence/raw/rdap_domain_getlnk.site.json"
+  },
+  {
+    "label": "rdap_domain_h5page.xyz",
+    "source_url": "https://rdap.org/domain/h5page.xyz",
+    "collected_utc": "2026-12-24T12:31:28+00:00",
+    "http_status": 200,
+    "bytes": 4630,
+    "sha256": "86cd7500e4f2bfd7ee6e31a95fa50ac653079913f26f64808110d5c5862f9437",
+    "local_path": "evidence/raw/rdap_domain_h5page.xyz.json"
+  },
+  {
+    "label": "rdap_domain_hjxgb.top",
+    "source_url": "https://rdap.org/domain/hjxgb.top",
+    "collected_utc": "2026-12-24T12:31:29+00:00",
+    "http_status": 200,
+    "bytes": 8550,
+    "sha256": "efed0780ef0a38a002cf3e7b9ab84416a0cd028974f17477943f8334c055ffbb",
+    "local_path": "evidence/raw/rdap_domain_hjxgb.top.json"
+  },
+  {
+    "label": "rdap_domain_link-trim.com",
+    "source_url": "https://rdap.org/domain/link-trim.com",
+    "collected_utc": "2026-12-24T12:48:11+00:00",
+    "http_status": 200,
+    "bytes": 2575,
+    "sha256": "cd4aee0815be21c2c876c7b3d4d0421a19a63f33ca4b0d838a294bd14807660f",
+    "local_path": "evidence/raw/rdap_domain_link-trim.com.json"
+  },
+  {
+    "label": "rdap_domain_nersi-ai.com",
+    "source_url": "https://rdap.org/domain/nersi-ai.com",
+    "collected_utc": "2026-12-24T12:38:16+00:00",
+    "http_status": 200,
+    "bytes": 2559,
+    "sha256": "65d6912b85909b160d385ba20b28f44577b7e4f3e51677845dd00cb7da60978b",
+    "local_path": "evidence/raw/rdap_domain_nersi-ai.com.json"
+  },
+  {
+    "label": "rdap_domain_truly2-ullam26.cfd",
+    "source_url": "https://rdap.org/domain/truly2-ullam26.cfd",
+    "collected_utc": "2026-12-24T12:31:36+00:00",
+    "http_status": 200,
+    "bytes": 4804,
+    "sha256": "9f39f0ea159d32e6c0158b0c51b0bc97187ade567edbb8935535808c3dd87999",
+    "local_path": "evidence/raw/rdap_domain_truly2-ullam26.cfd.json"
+  },
+  {
+    "label": "rdap_domain_xmassupport.online",
+    "source_url": "https://rdap.org/domain/xmassupport.online",
+    "collected_utc": "2026-12-24T12:38:12+00:00",
+    "http_status": 200,
+    "bytes": 5218,
+    "sha256": "3aa618f3cdf3ef08bd05e71eee1ff3e4e4cef7b7cdba12b8d672317a625144a3",
+    "local_path": "evidence/raw/rdap_domain_xmassupport.online.json"
+  },
+  {
+    "label": "urlscan_fmhapr",
+    "source_url": "https://urlscan.io/api/v1/search/?q=fmhapr&size=30",
+    "collected_utc": "2026-12-24T12:27:13+00:00",
+    "http_status": 200,
+    "bytes": 102,
+    "sha256": "5b2fc0f8c21a3754e4746c717ac6067304d9d721918953c37ca9709c57422030",
+    "local_path": "evidence/raw/urlscan_fmhapr.json"
+  },
+  {
+    "label": "urlscan_ip_102_68_85_213",
+    "source_url": "https://urlscan.io/api/v1/search/?q=ip%3A102.68.85.213&size=50",
+    "collected_utc": "2026-12-24T12:27:09+00:00",
+    "http_status": 200,
+    "bytes": 13001,
+    "sha256": "b9bcc11059152d10384d3575a023a1c08a612c098e7d547923ea6e2c1046578f",
+    "local_path": "evidence/raw/urlscan_ip_102_68_85_213.json"
+  },
+  {
+    "label": "urlscan_nersi_title",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.title%3ANERSI&size=50",
+    "collected_utc": "2026-12-24T12:27:05+00:00",
+    "http_status": 200,
+    "bytes": 87010,
+    "sha256": "ba8641520dee97cb226b9f11dc8e86a32a5a417155af139d9243cdbbf699501a",
+    "local_path": "evidence/raw/urlscan_nersi_title.json"
+  },
+  {
+    "label": "urlscan_nersi_url",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.url%3Anersi&size=50",
+    "collected_utc": "2026-12-24T12:27:04+00:00",
+    "http_status": 200,
+    "bytes": 63729,
+    "sha256": "9f3c17f42b4b8f5c4499675d249c5311fc9130cd6a55261f8dee2fb777add467",
+    "local_path": "evidence/raw/urlscan_nersi_url.json"
+  },
+  {
+    "label": "urlscan_nfsp_ng",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Anfsp.ng&size=50",
+    "collected_utc": "2026-12-24T12:27:03+00:00",
+    "http_status": 200,
+    "bytes": 7640,
+    "sha256": "2707662ca4421ac1e7e47ae8dd713fe964467c632ecd6bf9464b384d7c9076fa",
+    "local_path": "evidence/raw/urlscan_nfsp_ng.json"
+  },
+  {
+    "label": "urlscan_nigeria_grant",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.title%3A%22Nigeria%22%20AND%20%28page.title%3A%22Grant%22%20OR%20page.title%3A%22Relief%22%20OR%20page.title%3A%22Disbursement%22%29&size=50",
+    "collected_utc": "2026-12-24T12:27:17+00:00",
+    "http_status": 200,
+    "bytes": 5519,
+    "sha256": "638ce988b33d6ffbf6934a033ecfa82c88179733f11dd60cdfed0c40ab256556",
+    "local_path": "evidence/raw/urlscan_nigeria_grant.json"
+  },
+  {
+    "label": "urlscan_relief_fund_ng",
+    "source_url": "https://urlscan.io/api/v1/search/?q=page.url%3Arelief-fund%20OR%20page.url%3Afg-grant%20OR%20page.url%3Anersi-relief&size=50",
+    "collected_utc": "2026-12-24T12:27:08+00:00",
+    "http_status": 200,
+    "bytes": 10968,
+    "sha256": "8a34928069f4c69ded1fa41b3d3a64a0d76faf2905d73a5378624f13400007bd",
+    "local_path": "evidence/raw/urlscan_relief_fund_ng.json"
+  },
+  {
+    "label": "urlscan_txt_web333",
+    "source_url": "https://urlscan.io/api/v1/search/?q=domain%3Atxt-web333.github.io&size=50",
+    "collected_utc": "2026-12-24T12:27:07+00:00",
+    "http_status": 200,
+    "bytes": 10872,
+    "sha256": "51baedc29755209551c000094327088386cb99a75b9ca3cd3c119cc7e720d1f0",
+    "local_path": "evidence/raw/urlscan_txt_web333.json"
+  }
+]

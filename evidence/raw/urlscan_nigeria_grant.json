@@ -1,0 +1,179 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "bgp-ng.com"
+        },
+        "page": {
+          "url": "bgp-ng.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "bgp-ng.com",
+        "apexDomain": "bgp-ng.com",
+        "time": "2026-12-23T15:15:48.856Z",
+        "uuid": "01a2a378-bf2d-73b8-a808-87698cfd8185",
+        "url": "http://bgp-ng.com/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 3,
+        "dataLength": 1400188,
+        "encodedDataLength": 910456,
+        "requests": 99
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "redirected": "https-only",
+        "ip": "192.142.46.149",
+        "apexDomainAgeDays": 26,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Business grant programm - Smart AI investing in Nigeria",
+        "url": "https://bgp-ng.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "domainAgeDays": 26,
+        "tlsValidFrom": "2026-12-11T02:55:45.000Z",
+        "domain": "bgp-ng.com",
+        "apexDomain": "bgp-ng.com",
+        "asnname": "ULTAHOST-AS Ultahost, Inc., US",
+        "asn": "AS214036",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a378-bf2d-73b8-a808-87698cfd8185",
+      "_score": null,
+      "sort": [
+        1798038948856,
+        "01a2a378-bf2d-73b8-a808-87698cfd8185"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a378-bf2d-73b8-a808-87698cfd8185/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a378-bf2d-73b8-a808-87698cfd8185.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "healthcarestore.com.ng"
+        },
+        "page": {
+          "url": "healthcarestore.com.ng"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "healthcarestore.com.ng",
+        "apexDomain": "healthcarestore.com.ng",
+        "time": "2026-12-14T01:00:39.606Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a27210-a477-76ff-9e67-3e73b3168b1a",
+        "url": "https://healthcarestore.com.ng/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 2,
+        "dataLength": 2141025,
+        "encodedDataLength": 1094441,
+        "requests": 19
+      },
+      "page": {
+        "country": "US",
+        "server": "Vercel",
+        "redirected": "parent-domain",
+        "ip": "216.198.79.1",
+        "apexDomainAgeDays": 23,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "CapsaCare™ Neuropathy Relief Cream | Healthcare Store Nigeria",
+        "url": "https://www.healthcarestore.com.ng/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 7,
+        "domainAgeDays": 35,
+        "tlsValidFrom": "2026-12-06T05:07:14.000Z",
+        "domain": "www.healthcarestore.com.ng",
+        "apexDomain": "healthcarestore.com.ng",
+        "asnname": "AMAZON-02 - Amazon.com, Inc., US",
+        "asn": "AS16509",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27210-a477-76ff-9e67-3e73b3168b1a",
+      "_score": null,
+      "sort": [
+        1797210039606,
+        "01a27210-a477-76ff-9e67-3e73b3168b1a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27210-a477-76ff-9e67-3e73b3168b1a/",
+      "screenshot": "https://urlscan.io/screenshots/01a27210-a477-76ff-9e67-3e73b3168b1a.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "reliefcaresupport.com.ng"
+        },
+        "page": {
+          "url": "reliefcaresupport.com.ng"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "reliefcaresupport.com.ng",
+        "apexDomain": "reliefcaresupport.com.ng",
+        "time": "2026-11-28T03:43:22.486Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a2203f-fca5-77d9-84b4-dcbb80e375b8",
+        "url": "https://reliefcaresupport.com.ng/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 4,
+        "dataLength": 9355529,
+        "encodedDataLength": 7988457,
+        "requests": 35
+      },
+      "page": {
+        "country": "AE",
+        "server": "cloudflare",
+        "ip": "185.158.133.1",
+        "apexDomainAgeDays": 195,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Relief Care Support Services | Trusted Domestic Staff in Nigeria",
+        "url": "https://reliefcaresupport.com.ng/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 0,
+        "ptr": "lovable-app-cd-1-4.p.l5e.io",
+        "domainAgeDays": 195,
+        "tlsValidFrom": "2026-11-28T00:01:40.000Z",
+        "domain": "reliefcaresupport.com.ng",
+        "apexDomain": "reliefcaresupport.com.ng",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2203f-fca5-77d9-84b4-dcbb80e375b8",
+      "_score": null,
+      "sort": [
+        1795837402486,
+        "01a2203f-fca5-77d9-84b4-dcbb80e375b8"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2203f-fca5-77d9-84b4-dcbb80e375b8/",
+      "screenshot": "https://urlscan.io/screenshots/01a2203f-fca5-77d9-84b4-dcbb80e375b8.png"
+    }
+  ],
+  "total": 3,
+  "took": 1418,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

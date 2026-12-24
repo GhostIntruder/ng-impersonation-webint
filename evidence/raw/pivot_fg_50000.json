@@ -1,0 +1,2797 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "ime-wq.github.io/nersi-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-24T11:34:33.895Z",
+        "uuid": "01a2a7d4-a609-724f-9ca4-094c49c1684d",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 6428642,
+        "encodedDataLength": 5660300,
+        "requests": 41
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.110.153",
+        "apexDomainAgeDays": 7,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://ime-wq.github.io/nersi-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 25,
+        "ptr": "cdn-185-199-110-153.github.com",
+        "domainAgeDays": 7,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "ime-wq.github.io",
+        "apexDomain": "ime-wq.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a7d4-a609-724f-9ca4-094c49c1684d",
+      "_score": null,
+      "sort": [
+        1798112073895,
+        "01a2a7d4-a609-724f-9ca4-094c49c1684d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a7d4-a609-724f-9ca4-094c49c1684d/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a7d4-a609-724f-9ca4-094c49c1684d.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/nersi-batch-b"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-23T23:34:14.653Z",
+        "uuid": "01a2a540-becd-757d-b7ee-1662a840b48d",
+        "url": "https://gifmi.site/nersi-batch-b"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 2,
+        "dataLength": 2484803,
+        "encodedDataLength": 2259443,
+        "requests": 44
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.66.47.22",
+        "apexDomainAgeDays": 19,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 19,
+        "domainAgeDays": 19,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a540-becd-757d-b7ee-1662a840b48d",
+      "_score": null,
+      "sort": [
+        1798068854653,
+        "01a2a540-becd-757d-b7ee-1662a840b48d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a540-becd-757d-b7ee-1662a840b48d/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a540-becd-757d-b7ee-1662a840b48d.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "opayrelief.967f.xyz"
+        },
+        "page": {
+          "url": "opayrelief.967f.xyz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "opayrelief.967f.xyz",
+        "apexDomain": "967f.xyz",
+        "time": "2026-12-23T06:48:45.058Z",
+        "uuid": "01a2a1a8-b97c-75df-964c-f9b00354fad5",
+        "url": "https://opayrelief.967f.xyz/?s=wa"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 3,
+        "dataLength": 792693,
+        "encodedDataLength": 469264,
+        "requests": 29
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 206,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opayrelief.967f.xyz/?s=wa",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 26,
+        "domainAgeDays": 23,
+        "tlsValidFrom": "2026-11-26T23:47:45.000Z",
+        "domain": "opayrelief.967f.xyz",
+        "apexDomain": "967f.xyz",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a1a8-b97c-75df-964c-f9b00354fad5",
+      "_score": null,
+      "sort": [
+        1798008525058,
+        "01a2a1a8-b97c-75df-964c-f9b00354fad5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a1a8-b97c-75df-964c-f9b00354fad5/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a1a8-b97c-75df-964c-f9b00354fad5.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "nersi-nig.pages.dev"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "time": "2026-12-22T10:00:31.609Z",
+        "uuid": "01a29d31-d410-748a-b212-c5f737649772",
+        "url": "https://nersi-nig.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 2,
+        "dataLength": 2199501,
+        "encodedDataLength": 2093055,
+        "requests": 33
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 18,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 18,
+        "domainAgeDays": 18,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a29d31-d410-748a-b212-c5f737649772",
+      "_score": null,
+      "sort": [
+        1797933631609,
+        "01a29d31-d410-748a-b212-c5f737649772"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29d31-d410-748a-b212-c5f737649772/",
+      "screenshot": "https://urlscan.io/screenshots/01a29d31-d410-748a-b212-c5f737649772.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/nersi-batch-b"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-20T07:13:26.862Z",
+        "uuid": "01a2924c-3a10-744f-a19d-7885914b727a",
+        "url": "https://gifmi.site/nersi-batch-b",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 2,
+        "dataLength": 1071178,
+        "encodedDataLength": 129950,
+        "requests": 27
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.66.44.234",
+        "apexDomainAgeDays": 15,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 15,
+        "domainAgeDays": 15,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2924c-3a10-744f-a19d-7885914b727a",
+      "_score": null,
+      "sort": [
+        1797750806862,
+        "01a2924c-3a10-744f-a19d-7885914b727a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2924c-3a10-744f-a19d-7885914b727a/",
+      "screenshot": "https://urlscan.io/screenshots/01a2924c-3a10-744f-a19d-7885914b727a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nersi-50k-2.pages.dev"
+        },
+        "page": {
+          "url": "nersi-50k-2.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nersi-50k-2.pages.dev",
+        "apexDomain": "nersi-50k-2.pages.dev",
+        "time": "2026-12-19T17:36:35.244Z",
+        "uuid": "01a28f60-5e8c-748d-8e44-f098ed202f96",
+        "url": "https://nersi-50k-2.pages.dev/",
+        "tags": [
+          "@ecarlesi",
+          "possiblethreat",
+          "phishing"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 3,
+        "dataLength": 1945743,
+        "encodedDataLength": 693358,
+        "requests": 41
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 2,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DECEMBER DISBURSEMENT",
+        "url": "https://nersi-50k-2.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 2,
+        "tlsValidFrom": "2026-12-17T11:43:47.000Z",
+        "domain": "nersi-50k-2.pages.dev",
+        "apexDomain": "nersi-50k-2.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a28f60-5e8c-748d-8e44-f098ed202f96",
+      "_score": null,
+      "sort": [
+        1797701795244,
+        "01a28f60-5e8c-748d-8e44-f098ed202f96"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a28f60-5e8c-748d-8e44-f098ed202f96/",
+      "screenshot": "https://urlscan.io/screenshots/01a28f60-5e8c-748d-8e44-f098ed202f96.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nersi-50k-2.pages.dev"
+        },
+        "page": {
+          "url": "nersi-50k-2.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nersi-50k-2.pages.dev",
+        "apexDomain": "nersi-50k-2.pages.dev",
+        "time": "2026-12-19T07:33:25.970Z",
+        "uuid": "01a28d38-275f-7355-b0a5-f91395cfbb80",
+        "url": "http://nersi-50k-2.pages.dev/",
+        "tags": [
+          "@ecarlesi",
+          "possiblethreat",
+          "phishing"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 3,
+        "dataLength": 2065316,
+        "encodedDataLength": 749953,
+        "requests": 47
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 1,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DECEMBER DISBURSEMENT",
+        "url": "https://nersi-50k-2.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-17T11:43:47.000Z",
+        "domain": "nersi-50k-2.pages.dev",
+        "apexDomain": "nersi-50k-2.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a28d38-275f-7355-b0a5-f91395cfbb80",
+      "_score": null,
+      "sort": [
+        1797665605970,
+        "01a28d38-275f-7355-b0a5-f91395cfbb80"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a28d38-275f-7355-b0a5-f91395cfbb80/",
+      "screenshot": "https://urlscan.io/screenshots/01a28d38-275f-7355-b0a5-f91395cfbb80.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev/about"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev/about"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-17T19:44:41.509Z",
+        "uuid": "01a28588-f6f9-7364-82fd-0f4cceb9fe93",
+        "url": "https://opaycashrelief.pages.dev/about"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 3,
+        "dataLength": 2567610,
+        "encodedDataLength": 2133560,
+        "requests": 33
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/about",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 9,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a28588-f6f9-7364-82fd-0f4cceb9fe93",
+      "_score": null,
+      "sort": [
+        1797536681509,
+        "01a28588-f6f9-7364-82fd-0f4cceb9fe93"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a28588-f6f9-7364-82fd-0f4cceb9fe93/",
+      "screenshot": "https://urlscan.io/screenshots/01a28588-f6f9-7364-82fd-0f4cceb9fe93.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev/ng"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev/ng"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-17T19:11:11.207Z",
+        "uuid": "01a2856a-39ea-7448-a6ac-6670682067d9",
+        "url": "https://opaycashrelief.pages.dev/ng/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 2547142,
+        "encodedDataLength": 2231766,
+        "requests": 30
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/ng/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 9,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2856a-39ea-7448-a6ac-6670682067d9",
+      "_score": null,
+      "sort": [
+        1797534671207,
+        "01a2856a-39ea-7448-a6ac-6670682067d9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2856a-39ea-7448-a6ac-6670682067d9/",
+      "screenshot": "https://urlscan.io/screenshots/01a2856a-39ea-7448-a6ac-6670682067d9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/opay-50k-cash-relief"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-17T19:11:05.786Z",
+        "uuid": "01a2856a-30bb-73de-9764-1cb8793b4ae0",
+        "url": "https://gifmi.site/opay-50k-cash-relief"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 3,
+        "dataLength": 2412642,
+        "encodedDataLength": 2097409,
+        "requests": 34
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "2a06:98c1:3120::3",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 9,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2856a-30bb-73de-9764-1cb8793b4ae0",
+      "_score": null,
+      "sort": [
+        1797534665786,
+        "01a2856a-30bb-73de-9764-1cb8793b4ae0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2856a-30bb-73de-9764-1cb8793b4ae0/",
+      "screenshot": "https://urlscan.io/screenshots/01a2856a-30bb-73de-9764-1cb8793b4ae0.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-17T18:47:42.870Z",
+        "uuid": "01a28554-8129-76bc-a770-12ccf757de53",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 2,
+        "dataLength": 2375589,
+        "encodedDataLength": 2059479,
+        "requests": 27
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 9,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a28554-8129-76bc-a770-12ccf757de53",
+      "_score": null,
+      "sort": [
+        1797533262870,
+        "01a28554-8129-76bc-a770-12ccf757de53"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a28554-8129-76bc-a770-12ccf757de53/",
+      "screenshot": "https://urlscan.io/screenshots/01a28554-8129-76bc-a770-12ccf757de53.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-16T23:53:35.314Z",
+        "uuid": "01a28146-5995-7735-9c8c-19c9c9ba9b0a",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 2384438,
+        "encodedDataLength": 2009703,
+        "requests": 32
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 8,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a28146-5995-7735-9c8c-19c9c9ba9b0a",
+      "_score": null,
+      "sort": [
+        1797465215314,
+        "01a28146-5995-7735-9c8c-19c9c9ba9b0a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a28146-5995-7735-9c8c-19c9c9ba9b0a/",
+      "screenshot": "https://urlscan.io/screenshots/01a28146-5995-7735-9c8c-19c9c9ba9b0a.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-16T16:44:02.331Z",
+        "uuid": "01a27fbd-254b-7463-8dbf-19d67d3c5f95",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 7864540,
+        "encodedDataLength": 5596930,
+        "requests": 39
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 14,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 17,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 14,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27fbd-254b-7463-8dbf-19d67d3c5f95",
+      "_score": null,
+      "sort": [
+        1797439442331,
+        "01a27fbd-254b-7463-8dbf-19d67d3c5f95"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27fbd-254b-7463-8dbf-19d67d3c5f95/",
+      "screenshot": "https://urlscan.io/screenshots/01a27fbd-254b-7463-8dbf-19d67d3c5f95.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "nersi-nig.pages.dev"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "time": "2026-12-15T23:42:06.164Z",
+        "uuid": "01a27c15-97e9-76ff-b438-9a61df993970",
+        "url": "https://nersi-nig.pages.dev/#1797377991487"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 2086073,
+        "encodedDataLength": 1860651,
+        "requests": 34
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "same-domain",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 11,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 11,
+        "domainAgeDays": 11,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27c15-97e9-76ff-b438-9a61df993970",
+      "_score": null,
+      "sort": [
+        1797378126164,
+        "01a27c15-97e9-76ff-b438-9a61df993970"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27c15-97e9-76ff-b438-9a61df993970/",
+      "screenshot": "https://urlscan.io/screenshots/01a27c15-97e9-76ff-b438-9a61df993970.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/nersi-batch-b"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-15T11:11:21.378Z",
+        "uuid": "01a27966-41aa-727b-a28a-5b7bdb4a5633",
+        "url": "https://gifmi.site/nersi-batch-b"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 2028980,
+        "encodedDataLength": 1862946,
+        "requests": 32
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 11,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 11,
+        "domainAgeDays": 11,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27966-41aa-727b-a28a-5b7bdb4a5633",
+      "_score": null,
+      "sort": [
+        1797333081378,
+        "01a27966-41aa-727b-a28a-5b7bdb4a5633"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27966-41aa-727b-a28a-5b7bdb4a5633/",
+      "screenshot": "https://urlscan.io/screenshots/01a27966-41aa-727b-a28a-5b7bdb4a5633.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/nersi-batch-b"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-14T09:03:07.317Z",
+        "uuid": "01a273ca-7bb8-74aa-a09f-3bfb41d7994f",
+        "url": "https://gifmi.site/nersi-batch-b"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 2137726,
+        "encodedDataLength": 1912307,
+        "requests": 31
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 10,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a273ca-7bb8-74aa-a09f-3bfb41d7994f",
+      "_score": null,
+      "sort": [
+        1797238987317,
+        "01a273ca-7bb8-74aa-a09f-3bfb41d7994f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a273ca-7bb8-74aa-a09f-3bfb41d7994f/",
+      "screenshot": "https://urlscan.io/screenshots/01a273ca-7bb8-74aa-a09f-3bfb41d7994f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-13T21:07:01.130Z",
+        "uuid": "01a2713a-de74-77b4-b4f0-422018716366",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 1987686,
+        "encodedDataLength": 328438,
+        "requests": 31
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.66.44.125",
+        "apexDomainAgeDays": 5,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 5,
+        "domainAgeDays": 5,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2713a-de74-77b4-b4f0-422018716366",
+      "_score": null,
+      "sort": [
+        1797196021130,
+        "01a2713a-de74-77b4-b4f0-422018716366"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2713a-de74-77b4-b4f0-422018716366/",
+      "screenshot": "https://urlscan.io/screenshots/01a2713a-de74-77b4-b4f0-422018716366.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/nersi-batch-b"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-13T16:16:28.998Z",
+        "uuid": "01a27030-e30c-71bb-8cb3-a44ed78d8f58",
+        "url": "https://gifmi.site/nersi-batch-b"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 2,
+        "dataLength": 2163434,
+        "encodedDataLength": 1938107,
+        "requests": 32
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 9,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27030-e30c-71bb-8cb3-a44ed78d8f58",
+      "_score": null,
+      "sort": [
+        1797178588998,
+        "01a27030-e30c-71bb-8cb3-a44ed78d8f58"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27030-e30c-71bb-8cb3-a44ed78d8f58/",
+      "screenshot": "https://urlscan.io/screenshots/01a27030-e30c-71bb-8cb3-a44ed78d8f58.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-12T20:07:41.404Z",
+        "uuid": "01a26bde-39bc-74ec-97f9-aec828d94b6e",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 4,
+        "dataLength": 2488054,
+        "encodedDataLength": 2113341,
+        "requests": 31
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "2a06:98c1:3120::3",
+        "apexDomainAgeDays": 4,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "domainAgeDays": 4,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26bde-39bc-74ec-97f9-aec828d94b6e",
+      "_score": null,
+      "sort": [
+        1797106061404,
+        "01a26bde-39bc-74ec-97f9-aec828d94b6e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26bde-39bc-74ec-97f9-aec828d94b6e/",
+      "screenshot": "https://urlscan.io/screenshots/01a26bde-39bc-74ec-97f9-aec828d94b6e.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "nersi.1r25.xyz"
+        },
+        "page": {
+          "url": "nersi.1r25.xyz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nersi.1r25.xyz",
+        "apexDomain": "1r25.xyz",
+        "time": "2026-12-12T14:25:42.106Z",
+        "uuid": "01a26aa5-1cca-7260-86ee-57866e7db462",
+        "url": "https://nersi.1r25.xyz/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 3,
+        "dataLength": 340286,
+        "encodedDataLength": 236762,
+        "requests": 30
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 193,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.1r25.xyz/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 15,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-11-26T23:40:44.000Z",
+        "domain": "nersi.1r25.xyz",
+        "apexDomain": "1r25.xyz",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26aa5-1cca-7260-86ee-57866e7db462",
+      "_score": null,
+      "sort": [
+        1797085542106,
+        "01a26aa5-1cca-7260-86ee-57866e7db462"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26aa5-1cca-7260-86ee-57866e7db462/",
+      "screenshot": "https://urlscan.io/screenshots/01a26aa5-1cca-7260-86ee-57866e7db462.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-11T18:48:29.452Z",
+        "uuid": "01a2666e-f1c8-74cb-806f-e03f6cc3e76f",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 3,
+        "dataLength": 693593,
+        "encodedDataLength": 155654,
+        "requests": 57
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "2606:50c0:8001::153",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2666e-f1c8-74cb-806f-e03f6cc3e76f",
+      "_score": null,
+      "sort": [
+        1797014909452,
+        "01a2666e-f1c8-74cb-806f-e03f6cc3e76f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2666e-f1c8-74cb-806f-e03f6cc3e76f/",
+      "screenshot": "https://urlscan.io/screenshots/01a2666e-f1c8-74cb-806f-e03f6cc3e76f.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-11T18:43:38.531Z",
+        "uuid": "01a2666a-90f2-76bf-ac79-8d968f458467",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 2,
+        "dataLength": 6021970,
+        "encodedDataLength": 3533751,
+        "requests": 46
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2666a-90f2-76bf-ac79-8d968f458467",
+      "_score": null,
+      "sort": [
+        1797014618531,
+        "01a2666a-90f2-76bf-ac79-8d968f458467"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2666a-90f2-76bf-ac79-8d968f458467/",
+      "screenshot": "https://urlscan.io/screenshots/01a2666a-90f2-76bf-ac79-8d968f458467.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-11T18:36:01.975Z",
+        "uuid": "01a26663-e2e4-752a-891a-5e51c20d56b9",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 5977759,
+        "encodedDataLength": 3489552,
+        "requests": 39
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.111.153",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "ptr": "cdn-185-199-111-153.github.com",
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26663-e2e4-752a-891a-5e51c20d56b9",
+      "_score": null,
+      "sort": [
+        1797014161975,
+        "01a26663-e2e4-752a-891a-5e51c20d56b9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26663-e2e4-752a-891a-5e51c20d56b9/",
+      "screenshot": "https://urlscan.io/screenshots/01a26663-e2e4-752a-891a-5e51c20d56b9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-11T13:09:01.055Z",
+        "uuid": "01a26538-8d1f-71ae-9851-6e7944e31b50",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 3,
+        "dataLength": 2937661,
+        "encodedDataLength": 2193664,
+        "requests": 30
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 3,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "domainAgeDays": 3,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26538-8d1f-71ae-9851-6e7944e31b50",
+      "_score": null,
+      "sort": [
+        1796994541055,
+        "01a26538-8d1f-71ae-9851-6e7944e31b50"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26538-8d1f-71ae-9851-6e7944e31b50/",
+      "screenshot": "https://urlscan.io/screenshots/01a26538-8d1f-71ae-9851-6e7944e31b50.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-11T08:36:52.418Z",
+        "uuid": "01a2643e-96d6-719c-9bb9-d576f731ac91",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 2,
+        "dataLength": 2184299,
+        "encodedDataLength": 640932,
+        "requests": 79
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.66.47.131",
+        "apexDomainAgeDays": 3,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "domainAgeDays": 3,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2643e-96d6-719c-9bb9-d576f731ac91",
+      "_score": null,
+      "sort": [
+        1796978212418,
+        "01a2643e-96d6-719c-9bb9-d576f731ac91"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2643e-96d6-719c-9bb9-d576f731ac91/",
+      "screenshot": "https://urlscan.io/screenshots/01a2643e-96d6-719c-9bb9-d576f731ac91.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/nersi-batch-b"
+        },
+        "page": {
+          "url": "nersi-nig.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-10T20:24:24.414Z",
+        "uuid": "01a261a0-cab4-760c-b04e-e32b9bcbd9c2",
+        "url": "https://gifmi.site/nersi-batch-b"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 3010529,
+        "encodedDataLength": 2416370,
+        "requests": 32
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 6,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi-nig.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 6,
+        "domainAgeDays": 6,
+        "tlsValidFrom": "2026-12-04T08:52:49.000Z",
+        "domain": "nersi-nig.pages.dev",
+        "apexDomain": "nersi-nig.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a261a0-cab4-760c-b04e-e32b9bcbd9c2",
+      "_score": null,
+      "sort": [
+        1796934264414,
+        "01a261a0-cab4-760c-b04e-e32b9bcbd9c2"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a261a0-cab4-760c-b04e-e32b9bcbd9c2/",
+      "screenshot": "https://urlscan.io/screenshots/01a261a0-cab4-760c-b04e-e32b9bcbd9c2.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "txt-web333.github.io"
+        },
+        "page": {
+          "url": "txt-web333.github.io"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "time": "2026-12-10T14:41:23.192Z",
+        "uuid": "01a26066-9a14-73eb-bfac-b9a5da656737",
+        "url": "https://txt-web333.github.io/"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 2,
+        "dataLength": 6101259,
+        "encodedDataLength": 3613191,
+        "requests": 45
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "ip": "185.199.108.153",
+        "apexDomainAgeDays": 8,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 11,
+        "ptr": "cdn-185-199-108-153.github.com",
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26066-9a14-73eb-bfac-b9a5da656737",
+      "_score": null,
+      "sort": [
+        1796913683192,
+        "01a26066-9a14-73eb-bfac-b9a5da656737"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26066-9a14-73eb-bfac-b9a5da656737/",
+      "screenshot": "https://urlscan.io/screenshots/01a26066-9a14-73eb-bfac-b9a5da656737.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "getlnk.site/FG-NERSI-N50k"
+        },
+        "page": {
+          "url": "fgn-nersi.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "getlnk.site",
+        "apexDomain": "getlnk.site",
+        "time": "2026-12-10T12:01:59.761Z",
+        "uuid": "01a25fd4-cfd5-77ea-bef7-f4ea8fefc0f1",
+        "url": "https://getlnk.site/FG-NERSI-N50k"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 3,
+        "dataLength": 4685260,
+        "encodedDataLength": 2141590,
+        "requests": 43
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.66.45.18",
+        "apexDomainAgeDays": 1,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://fgn-nersi.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-08T12:06:42.000Z",
+        "domain": "fgn-nersi.pages.dev",
+        "apexDomain": "fgn-nersi.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25fd4-cfd5-77ea-bef7-f4ea8fefc0f1",
+      "_score": null,
+      "sort": [
+        1796904119761,
+        "01a25fd4-cfd5-77ea-bef7-f4ea8fefc0f1"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25fd4-cfd5-77ea-bef7-f4ea8fefc0f1/",
+      "screenshot": "https://urlscan.io/screenshots/01a25fd4-cfd5-77ea-bef7-f4ea8fefc0f1.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "getlnk.site/CASH-RELIEF"
+        },
+        "page": {
+          "url": "nersi-batch-2.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "getlnk.site",
+        "apexDomain": "getlnk.site",
+        "time": "2026-12-10T10:59:10.204Z",
+        "uuid": "01a25f9b-474d-7009-a7bd-229c9b80a2d9",
+        "url": "https://getlnk.site/CASH-RELIEF"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 3,
+        "dataLength": 6843029,
+        "encodedDataLength": 2446768,
+        "requests": 47
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.66.47.41",
+        "apexDomainAgeDays": 4,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT (Batch B)",
+        "url": "https://nersi-batch-2.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "domainAgeDays": 4,
+        "tlsValidFrom": "2026-12-06T05:22:29.000Z",
+        "domain": "nersi-batch-2.pages.dev",
+        "apexDomain": "nersi-batch-2.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25f9b-474d-7009-a7bd-229c9b80a2d9",
+      "_score": null,
+      "sort": [
+        1796900350204,
+        "01a25f9b-474d-7009-a7bd-229c9b80a2d9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25f9b-474d-7009-a7bd-229c9b80a2d9/",
+      "screenshot": "https://urlscan.io/screenshots/01a25f9b-474d-7009-a7bd-229c9b80a2d9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nersi-batch-2.pages.dev"
+        },
+        "page": {
+          "url": "nersi-batch-2.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nersi-batch-2.pages.dev",
+        "apexDomain": "nersi-batch-2.pages.dev",
+        "time": "2026-12-10T10:00:12.395Z",
+        "uuid": "01a25f65-424e-72e9-818a-6fb74cae2dc5",
+        "url": "https://nersi-batch-2.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 3,
+        "dataLength": 5076166,
+        "encodedDataLength": 2284974,
+        "requests": 40
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.66.44.215",
+        "apexDomainAgeDays": 4,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT (Batch B)",
+        "url": "https://nersi-batch-2.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "domainAgeDays": 4,
+        "tlsValidFrom": "2026-12-06T05:22:29.000Z",
+        "domain": "nersi-batch-2.pages.dev",
+        "apexDomain": "nersi-batch-2.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25f65-424e-72e9-818a-6fb74cae2dc5",
+      "_score": null,
+      "sort": [
+        1796896812395,
+        "01a25f65-424e-72e9-818a-6fb74cae2dc5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25f65-424e-72e9-818a-6fb74cae2dc5/",
+      "screenshot": "https://urlscan.io/screenshots/01a25f65-424e-72e9-818a-6fb74cae2dc5.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-10T03:57:55.213Z",
+        "uuid": "01a25e19-a5d0-740f-b0c2-de25bb32bb3c",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 2900369,
+        "encodedDataLength": 2217308,
+        "requests": 30
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 1,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25e19-a5d0-740f-b0c2-de25bb32bb3c",
+      "_score": null,
+      "sort": [
+        1796875075213,
+        "01a25e19-a5d0-740f-b0c2-de25bb32bb3c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25e19-a5d0-740f-b0c2-de25bb32bb3c/",
+      "screenshot": "https://urlscan.io/screenshots/01a25e19-a5d0-740f-b0c2-de25bb32bb3c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "online-nersi-fg-50k.blogspot.com"
+        },
+        "page": {
+          "url": "online-nersi-fg-50k.blogspot.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "online-nersi-fg-50k.blogspot.com",
+        "apexDomain": "online-nersi-fg-50k.blogspot.com",
+        "time": "2026-12-10T01:27:29.178Z",
+        "uuid": "01a25d8f-d38a-74b2-860f-f915e0505d9f",
+        "url": "http://online-nersi-fg-50k.blogspot.com/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 5065005,
+        "encodedDataLength": 3288775,
+        "requests": 42
+      },
+      "page": {
+        "country": "US",
+        "server": "GSE",
+        "redirected": "https-only",
+        "ip": "142.251.16.132",
+        "apexDomainAgeDays": 0,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://online-nersi-fg-50k.blogspot.com/",
+        "tlsValidDays": 83,
+        "tlsAgeDays": 36,
+        "ptr": "bl-in-f132.1e100.net",
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-03T08:28:12.000Z",
+        "domain": "online-nersi-fg-50k.blogspot.com",
+        "apexDomain": "online-nersi-fg-50k.blogspot.com",
+        "asnname": "GOOGLE - Google LLC, US",
+        "asn": "AS15169",
+        "tlsIssuer": "WE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25d8f-d38a-74b2-860f-f915e0505d9f",
+      "_score": null,
+      "sort": [
+        1796866049178,
+        "01a25d8f-d38a-74b2-860f-f915e0505d9f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25d8f-d38a-74b2-860f-f915e0505d9f/",
+      "screenshot": "https://urlscan.io/screenshots/01a25d8f-d38a-74b2-860f-f915e0505d9f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-10T00:43:23.732Z",
+        "uuid": "01a25d67-8783-758e-98ac-ef44b297f9f1",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 2,
+        "dataLength": 3028368,
+        "encodedDataLength": 2225456,
+        "requests": 38
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 1,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25d67-8783-758e-98ac-ef44b297f9f1",
+      "_score": null,
+      "sort": [
+        1796863403732,
+        "01a25d67-8783-758e-98ac-ef44b297f9f1"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25d67-8783-758e-98ac-ef44b297f9f1/",
+      "screenshot": "https://urlscan.io/screenshots/01a25d67-8783-758e-98ac-ef44b297f9f1.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "relief.elite-claim.space.link-trim.com"
+        },
+        "page": {
+          "url": "relief.elite-claim.space.link-trim.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "www.relief.elite-claim.space.link-trim.com",
+        "apexDomain": "link-trim.com",
+        "time": "2026-12-09T10:48:32.336Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a25a6b-3579-7012-932c-bbb45fd13d8e",
+        "url": "https://www.relief.elite-claim.space.link-trim.com/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 3,
+        "dataLength": 2038214,
+        "encodedDataLength": 958590,
+        "requests": 30
+      },
+      "page": {
+        "country": "US",
+        "server": "LiteSpeed",
+        "ip": "64.20.37.26",
+        "apexDomainAgeDays": 757,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Batch B ₦50,000 CASH RELIEF FUND FOR ALL CITIZENS, NO BVN REQUIRED",
+        "url": "https://www.relief.elite-claim.space.link-trim.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 7,
+        "ptr": "webhosting2048.is.cc",
+        "domainAgeDays": 7,
+        "tlsValidFrom": "2026-12-01T17:00:52.000Z",
+        "domain": "www.relief.elite-claim.space.link-trim.com",
+        "apexDomain": "link-trim.com",
+        "asnname": "IS-AS-1 - Interserver, Inc, US",
+        "asn": "AS19318",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25a6b-3579-7012-932c-bbb45fd13d8e",
+      "_score": null,
+      "sort": [
+        1796813312336,
+        "01a25a6b-3579-7012-932c-bbb45fd13d8e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25a6b-3579-7012-932c-bbb45fd13d8e/",
+      "screenshot": "https://urlscan.io/screenshots/01a25a6b-3579-7012-932c-bbb45fd13d8e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-08T12:00:28.302Z",
+        "uuid": "01a25586-b50b-723a-b1d0-3e95b788fb6e",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 3178601,
+        "encodedDataLength": 2436847,
+        "requests": 31
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "172.66.47.131",
+        "apexDomainAgeDays": 0,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25586-b50b-723a-b1d0-3e95b788fb6e",
+      "_score": null,
+      "sort": [
+        1796731228302,
+        "01a25586-b50b-723a-b1d0-3e95b788fb6e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25586-b50b-723a-b1d0-3e95b788fb6e/",
+      "screenshot": "https://urlscan.io/screenshots/01a25586-b50b-723a-b1d0-3e95b788fb6e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opaycashrelief.pages.dev"
+        },
+        "page": {
+          "url": "opaycashrelief.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "time": "2026-12-08T10:46:52.002Z",
+        "uuid": "01a25543-54b0-72af-92c7-d0c0b481af5d",
+        "url": "https://opaycashrelief.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 2,
+        "dataLength": 3168589,
+        "encodedDataLength": 2367876,
+        "requests": 30
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 0,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opaycashrelief.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-08T04:56:53.000Z",
+        "domain": "opaycashrelief.pages.dev",
+        "apexDomain": "opaycashrelief.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25543-54b0-72af-92c7-d0c0b481af5d",
+      "_score": null,
+      "sort": [
+        1796726812002,
+        "01a25543-54b0-72af-92c7-d0c0b481af5d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25543-54b0-72af-92c7-d0c0b481af5d/",
+      "screenshot": "https://urlscan.io/screenshots/01a25543-54b0-72af-92c7-d0c0b481af5d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "opayrelieffund.pages.dev"
+        },
+        "page": {
+          "url": "opayrelieffund.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "opayrelieffund.pages.dev",
+        "apexDomain": "opayrelieffund.pages.dev",
+        "time": "2026-12-06T14:06:41.173Z",
+        "uuid": "01a24bad-8b28-727b-b7a3-d0ab16598f81",
+        "url": "http://opayrelieffund.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 4,
+        "dataLength": 2610987,
+        "encodedDataLength": 2117152,
+        "requests": 40
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "2606:4700:310c::ac42:2cf5",
+        "apexDomainAgeDays": 1,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opayrelieffund.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-04T17:29:33.000Z",
+        "domain": "opayrelieffund.pages.dev",
+        "apexDomain": "opayrelieffund.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24bad-8b28-727b-b7a3-d0ab16598f81",
+      "_score": null,
+      "sort": [
+        1796566001173,
+        "01a24bad-8b28-727b-b7a3-d0ab16598f81"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24bad-8b28-727b-b7a3-d0ab16598f81/",
+      "screenshot": "https://urlscan.io/screenshots/01a24bad-8b28-727b-b7a3-d0ab16598f81.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "getlnk.site/FG-NERSI-N50k"
+        },
+        "page": {
+          "url": "fg-nersi.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "getlnk.site",
+        "apexDomain": "getlnk.site",
+        "time": "2026-12-06T11:22:31.852Z",
+        "uuid": "01a24b16-e1fb-74a7-87cc-1bd71e14c74c",
+        "url": "https://getlnk.site/FG-NERSI-N50k"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 3,
+        "dataLength": 1603682,
+        "encodedDataLength": 566845,
+        "requests": 39
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.66.44.168",
+        "apexDomainAgeDays": 5,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://fg-nersi.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 5,
+        "domainAgeDays": 5,
+        "tlsValidFrom": "2026-12-01T09:59:15.000Z",
+        "domain": "fg-nersi.pages.dev",
+        "apexDomain": "fg-nersi.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24b16-e1fb-74a7-87cc-1bd71e14c74c",
+      "_score": null,
+      "sort": [
+        1796556151852,
+        "01a24b16-e1fb-74a7-87cc-1bd71e14c74c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24b16-e1fb-74a7-87cc-1bd71e14c74c/",
+      "screenshot": "https://urlscan.io/screenshots/01a24b16-e1fb-74a7-87cc-1bd71e14c74c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "txt-web333.github.io"
+        },
+        "page": {
+          "url": "txt-web333.github.io"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "time": "2026-12-05T18:49:24.502Z",
+        "uuid": "01a24789-dee3-703c-a847-a35047a89c8f",
+        "url": "https://txt-web333.github.io/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 3,
+        "dataLength": 3836246,
+        "encodedDataLength": 2068090,
+        "requests": 35
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 3,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 65,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 3,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24789-dee3-703c-a847-a35047a89c8f",
+      "_score": null,
+      "sort": [
+        1796496564502,
+        "01a24789-dee3-703c-a847-a35047a89c8f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24789-dee3-703c-a847-a35047a89c8f/",
+      "screenshot": "https://urlscan.io/screenshots/01a24789-dee3-703c-a847-a35047a89c8f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "getlnk.site/FG-NERSI-N50k"
+        },
+        "page": {
+          "url": "fg-nersi.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "getlnk.site",
+        "apexDomain": "getlnk.site",
+        "time": "2026-12-05T15:04:44.669Z",
+        "uuid": "01a246bc-354a-7699-8759-c39ded33eced",
+        "url": "https://getlnk.site/FG-NERSI-N50k",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 2,
+        "dataLength": 5294733,
+        "encodedDataLength": 2461664,
+        "requests": 42
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.66.47.88",
+        "apexDomainAgeDays": 4,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://fg-nersi.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "domainAgeDays": 4,
+        "tlsValidFrom": "2026-12-01T09:59:15.000Z",
+        "domain": "fg-nersi.pages.dev",
+        "apexDomain": "fg-nersi.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a246bc-354a-7699-8759-c39ded33eced",
+      "_score": null,
+      "sort": [
+        1796483084669,
+        "01a246bc-354a-7699-8759-c39ded33eced"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a246bc-354a-7699-8759-c39ded33eced/",
+      "screenshot": "https://urlscan.io/screenshots/01a246bc-354a-7699-8759-c39ded33eced.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nersi-50k.pages.dev"
+        },
+        "page": {
+          "url": "nersi-50k.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nersi-50k.pages.dev",
+        "apexDomain": "nersi-50k.pages.dev",
+        "time": "2026-12-04T20:22:54.805Z",
+        "uuid": "01a242b9-3f59-73b9-8321-9ddef3e7dfb4",
+        "url": "http://nersi-50k.pages.dev/"
+      },
+      "stats": {
+        "uniqIPs": 13,
+        "uniqCountries": 4,
+        "dataLength": 4973602,
+        "encodedDataLength": 2262969,
+        "requests": 42
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "2a06:98c1:3121::3",
+        "apexDomainAgeDays": 3,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT (Batch B)",
+        "url": "https://nersi-50k.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "domainAgeDays": 3,
+        "tlsValidFrom": "2026-12-01T09:56:47.000Z",
+        "domain": "nersi-50k.pages.dev",
+        "apexDomain": "nersi-50k.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a242b9-3f59-73b9-8321-9ddef3e7dfb4",
+      "_score": null,
+      "sort": [
+        1796415774805,
+        "01a242b9-3f59-73b9-8321-9ddef3e7dfb4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a242b9-3f59-73b9-8321-9ddef3e7dfb4/",
+      "screenshot": "https://urlscan.io/screenshots/01a242b9-3f59-73b9-8321-9ddef3e7dfb4.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "getlnk.site/FG-NERSI-N50k"
+        },
+        "page": {
+          "url": "fg-nersi.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "getlnk.site",
+        "apexDomain": "getlnk.site",
+        "time": "2026-12-04T14:47:45.819Z",
+        "uuid": "01a24186-6a52-751e-98d6-38b939369715",
+        "url": "https://getlnk.site/FG-NERSI-N50k"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 5,
+        "dataLength": 4960815,
+        "encodedDataLength": 2250410,
+        "requests": 42
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.66.44.168",
+        "apexDomainAgeDays": 3,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://fg-nersi.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "domainAgeDays": 3,
+        "tlsValidFrom": "2026-12-01T09:59:15.000Z",
+        "domain": "fg-nersi.pages.dev",
+        "apexDomain": "fg-nersi.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24186-6a52-751e-98d6-38b939369715",
+      "_score": null,
+      "sort": [
+        1796395665819,
+        "01a24186-6a52-751e-98d6-38b939369715"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24186-6a52-751e-98d6-38b939369715/",
+      "screenshot": "https://urlscan.io/screenshots/01a24186-6a52-751e-98d6-38b939369715.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "nersi.h5page.xyz"
+        },
+        "page": {
+          "url": "nersi.h5page.xyz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nersi.h5page.xyz",
+        "apexDomain": "h5page.xyz",
+        "time": "2026-12-04T13:01:44.409Z",
+        "uuid": "01a24124-f944-72ad-b77b-1b9dd8a135e2",
+        "url": "https://nersi.h5page.xyz/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 335596,
+        "encodedDataLength": 217210,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 182,
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.h5page.xyz/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-01T18:26:43.000Z",
+        "domain": "nersi.h5page.xyz",
+        "apexDomain": "h5page.xyz",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24124-f944-72ad-b77b-1b9dd8a135e2",
+      "_score": null,
+      "sort": [
+        1796389304409,
+        "01a24124-f944-72ad-b77b-1b9dd8a135e2"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24124-f944-72ad-b77b-1b9dd8a135e2/",
+      "screenshot": "https://urlscan.io/screenshots/01a24124-f944-72ad-b77b-1b9dd8a135e2.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "hrz.s.gy/nersi-batch2-50k-fund"
+        },
+        "page": {
+          "url": "rehx01.github.io/nersi/nersi-relief-fund.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "hrz.s.gy",
+        "apexDomain": "s.gy",
+        "time": "2026-12-03T15:08:13.192Z",
+        "uuid": "01a23c72-b056-76db-a66c-5b0f0185ca5c",
+        "url": "https://hrz.s.gy/nersi-batch2-50k-fund"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 7444685,
+        "encodedDataLength": 3523596,
+        "requests": 38
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 1,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://rehx01.github.io/nersi/nersi-relief-fund.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 63,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "rehx01.github.io",
+        "apexDomain": "rehx01.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23c72-b056-76db-a66c-5b0f0185ca5c",
+      "_score": null,
+      "sort": [
+        1796310493192,
+        "01a23c72-b056-76db-a66c-5b0f0185ca5c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23c72-b056-76db-a66c-5b0f0185ca5c/",
+      "screenshot": "https://urlscan.io/screenshots/01a23c72-b056-76db-a66c-5b0f0185ca5c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nersi.46rf1.top"
+        },
+        "page": {
+          "url": "nersi.46rf1.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nersi.46rf1.top",
+        "apexDomain": "46rf1.top",
+        "time": "2026-12-03T08:09:36.470Z",
+        "uuid": "01a23af3-85e4-7138-95fd-b6c19c33e2a7",
+        "url": "https://nersi.46rf1.top/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 2,
+        "dataLength": 377703,
+        "encodedDataLength": 252703,
+        "requests": 33
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 191,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.46rf1.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 14,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-19T05:50:27.000Z",
+        "domain": "nersi.46rf1.top",
+        "apexDomain": "46rf1.top",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23af3-85e4-7138-95fd-b6c19c33e2a7",
+      "_score": null,
+      "sort": [
+        1796285376470,
+        "01a23af3-85e4-7138-95fd-b6c19c33e2a7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23af3-85e4-7138-95fd-b6c19c33e2a7/",
+      "screenshot": "https://urlscan.io/screenshots/01a23af3-85e4-7138-95fd-b6c19c33e2a7.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "nersi.1r25.xyz"
+        },
+        "page": {
+          "url": "nersi.1r25.xyz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nersi.1r25.xyz",
+        "apexDomain": "1r25.xyz",
+        "time": "2026-12-02T21:19:56.249Z",
+        "uuid": "01a238a0-c0db-725c-b7c6-e038f9c78fbf",
+        "url": "https://nersi.1r25.xyz/"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 2,
+        "dataLength": 352016,
+        "encodedDataLength": 245843,
+        "requests": 35
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 183,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.1r25.xyz/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 5,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-26T23:40:44.000Z",
+        "domain": "nersi.1r25.xyz",
+        "apexDomain": "1r25.xyz",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a238a0-c0db-725c-b7c6-e038f9c78fbf",
+      "_score": null,
+      "sort": [
+        1796246396249,
+        "01a238a0-c0db-725c-b7c6-e038f9c78fbf"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a238a0-c0db-725c-b7c6-e038f9c78fbf/",
+      "screenshot": "https://urlscan.io/screenshots/01a238a0-c0db-725c-b7c6-e038f9c78fbf.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/nersi-batch-b"
+        },
+        "page": {
+          "url": "nersi.pages.dev"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-12-02T18:27:36.960Z",
+        "uuid": "01a23802-fa2e-77f5-9e38-c9045b543e53",
+        "url": "https://gifmi.site/nersi-batch-b"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 4,
+        "dataLength": 2045454,
+        "encodedDataLength": 1876522,
+        "requests": 40
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "2606:4700:310c::ac42:2ce5",
+        "apexDomainAgeDays": 4,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.pages.dev/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "domainAgeDays": 4,
+        "tlsValidFrom": "2026-11-28T11:43:31.000Z",
+        "domain": "nersi.pages.dev",
+        "apexDomain": "nersi.pages.dev",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23802-fa2e-77f5-9e38-c9045b543e53",
+      "_score": null,
+      "sort": [
+        1796236056960,
+        "01a23802-fa2e-77f5-9e38-c9045b543e53"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23802-fa2e-77f5-9e38-c9045b543e53/",
+      "screenshot": "https://urlscan.io/screenshots/01a23802-fa2e-77f5-9e38-c9045b543e53.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "nersi.hjxgb.top"
+        },
+        "page": {
+          "url": "nersi.hjxgb.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nersi.hjxgb.top",
+        "apexDomain": "hjxgb.top",
+        "time": "2026-12-02T17:26:14.778Z",
+        "uuid": "01a237ca-cfa4-70a2-b965-db9219311160",
+        "url": "https://nersi.hjxgb.top/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 3,
+        "dataLength": 352382,
+        "encodedDataLength": 251175,
+        "requests": 32
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 1388,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.hjxgb.top/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 42,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-10-21T11:12:35.000Z",
+        "domain": "nersi.hjxgb.top",
+        "apexDomain": "hjxgb.top",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a237ca-cfa4-70a2-b965-db9219311160",
+      "_score": null,
+      "sort": [
+        1796232374778,
+        "01a237ca-cfa4-70a2-b965-db9219311160"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a237ca-cfa4-70a2-b965-db9219311160/",
+      "screenshot": "https://urlscan.io/screenshots/01a237ca-cfa4-70a2-b965-db9219311160.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "nersi.h5page.xyz"
+        },
+        "page": {
+          "url": "nersi.h5page.xyz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "nersi.h5page.xyz",
+        "apexDomain": "h5page.xyz",
+        "time": "2026-12-02T17:19:03.247Z",
+        "uuid": "01a237c4-39a4-74ae-a2b0-fdbe6d00fabe",
+        "url": "https://nersi.h5page.xyz/"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 3,
+        "dataLength": 352348,
+        "encodedDataLength": 252228,
+        "requests": 35
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.96.3",
+        "apexDomainAgeDays": 180,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://nersi.h5page.xyz/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-01T18:26:43.000Z",
+        "domain": "nersi.h5page.xyz",
+        "apexDomain": "h5page.xyz",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a237c4-39a4-74ae-a2b0-fdbe6d00fabe",
+      "_score": null,
+      "sort": [
+        1796231943247,
+        "01a237c4-39a4-74ae-a2b0-fdbe6d00fabe"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a237c4-39a4-74ae-a2b0-fdbe6d00fabe/",
+      "screenshot": "https://urlscan.io/screenshots/01a237c4-39a4-74ae-a2b0-fdbe6d00fabe.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "fg-nersi-batch-50k-transfer.blogspot.com"
+        },
+        "page": {
+          "url": "fg-nersi-batch-50k-transfer.blogspot.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "fg-nersi-batch-50k-transfer.blogspot.com",
+        "apexDomain": "fg-nersi-batch-50k-transfer.blogspot.com",
+        "time": "2026-12-02T17:08:09.609Z",
+        "uuid": "01a237ba-34fd-7283-9295-7c2c2413bfd0",
+        "url": "http://fg-nersi-batch-50k-transfer.blogspot.com/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 6099781,
+        "encodedDataLength": 3535146,
+        "requests": 40
+      },
+      "page": {
+        "country": "DE",
+        "server": "GSE",
+        "redirected": "https-only",
+        "ip": "2a00:1450:4001:c0f::84",
+        "apexDomainAgeDays": 0,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://fg-nersi-batch-50k-transfer.blogspot.com/",
+        "tlsValidDays": 83,
+        "tlsAgeDays": 29,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-03T08:28:12.000Z",
+        "domain": "fg-nersi-batch-50k-transfer.blogspot.com",
+        "apexDomain": "fg-nersi-batch-50k-transfer.blogspot.com",
+        "asnname": "GOOGLE - Google LLC, US",
+        "asn": "AS15169",
+        "tlsIssuer": "WE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a237ba-34fd-7283-9295-7c2c2413bfd0",
+      "_score": null,
+      "sort": [
+        1796231289609,
+        "01a237ba-34fd-7283-9295-7c2c2413bfd0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a237ba-34fd-7283-9295-7c2c2413bfd0/",
+      "screenshot": "https://urlscan.io/screenshots/01a237ba-34fd-7283-9295-7c2c2413bfd0.png"
+    }
+  ],
+  "total": 62,
+  "took": 18,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

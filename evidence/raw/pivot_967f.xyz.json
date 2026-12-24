@@ -1,0 +1,117 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "opayrelief.967f.xyz"
+        },
+        "page": {
+          "url": "opayrelief.967f.xyz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "opayrelief.967f.xyz",
+        "apexDomain": "967f.xyz",
+        "time": "2026-12-23T06:48:45.058Z",
+        "uuid": "01a2a1a8-b97c-75df-964c-f9b00354fad5",
+        "url": "https://opayrelief.967f.xyz/?s=wa"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 3,
+        "dataLength": 792693,
+        "encodedDataLength": 469264,
+        "requests": 29
+      },
+      "page": {
+        "server": "cloudflare",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 206,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opayrelief.967f.xyz/?s=wa",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 26,
+        "domainAgeDays": 23,
+        "tlsValidFrom": "2026-11-26T23:47:45.000Z",
+        "domain": "opayrelief.967f.xyz",
+        "apexDomain": "967f.xyz",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a1a8-b97c-75df-964c-f9b00354fad5",
+      "_score": null,
+      "sort": [
+        1798008525058,
+        "01a2a1a8-b97c-75df-964c-f9b00354fad5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a1a8-b97c-75df-964c-f9b00354fad5/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a1a8-b97c-75df-964c-f9b00354fad5.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "gifmi.site/opay-50k-relief"
+        },
+        "page": {
+          "url": "opayrelief.967f.xyz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "gifmi.site",
+        "apexDomain": "gifmi.site",
+        "time": "2026-11-29T09:16:48.397Z",
+        "uuid": "01a22697-a1e6-77c4-95d1-11230ca4bf6c",
+        "url": "https://gifmi.site/opay-50k-relief"
+      },
+      "stats": {
+        "uniqIPs": 13,
+        "uniqCountries": 3,
+        "dataLength": 4252085,
+        "encodedDataLength": 2765365,
+        "requests": 59
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "188.114.97.3",
+        "apexDomainAgeDays": 183,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OPay ₦50,000 NERSI Relief Support Funds",
+        "url": "https://opayrelief.967f.xyz/?s=wa",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-26T23:47:45.000Z",
+        "domain": "opayrelief.967f.xyz",
+        "apexDomain": "967f.xyz",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a22697-a1e6-77c4-95d1-11230ca4bf6c",
+      "_score": null,
+      "sort": [
+        1795943808397,
+        "01a22697-a1e6-77c4-95d1-11230ca4bf6c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22697-a1e6-77c4-95d1-11230ca4bf6c/",
+      "screenshot": "https://urlscan.io/screenshots/01a22697-a1e6-77c4-95d1-11230ca4bf6c.png"
+    }
+  ],
+  "total": 2,
+  "took": 30,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

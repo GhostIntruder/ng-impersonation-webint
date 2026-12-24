@@ -1,59 +1,59 @@
-# Methodology
+# Methodology, OpSec & Analytical Standards
 
-## Scope
+This document defines the collection constraints, analytical rubric, verification rules, and ethical boundaries used for this self-directed WEBINT portfolio investigation.
 
-This is a self-directed WEBINT investigation using public information. I reviewed websites and infrastructure connected to NERSI- and OPay-branded ₦50,000 relief claims. The collection window for the saved metadata was 24 December 2026 (UTC), with historical URL scan records dating from 24 November to 24 December 2026.
+## 1. Scope & Disclosure
 
-I did not make direct requests to the suspected websites, submit forms, create accounts, or attempt to access private information.
+- **Purpose:** Public-source portfolio sample demonstrating repeatable OSINT/WEBINT collection, pivoting, clustering, false-positive filtering, and intelligence reporting.
+- **Prior work:** Commercial OSINT/WEBINT engagements conducted for prior employers/clients remain under NDA and are excluded from this repository.
+- **Collection window:** Passive metadata snapshot collected on **2026-12-24 (UTC)**. Historical scan timestamps span **2026-11-24 to 2026-12-24 (UTC)**.
 
-## Sources used
+## 2. Strictly Passive Collection & OpSec
 
-| Source | What I used it for |
+No suspected malicious, phishing, or impersonation host was contacted directly during collection. All telemetry was retrieved from third-party public metadata APIs:
+
+| Source | Data Collected | Active Contact with Target? |
+| --- | --- | --- |
+| `urlscan.io` Search API (`/api/v1/search/`) | Historical scan timestamps, page titles, URLs, observed IPs/ASNs, HTTP status codes, and linked-domain pivot hits | No |
+| `rdap.org` (RDAP) | Domain registration/expiration dates, registrar names, EPP status codes, and authoritative nameservers | No |
+| Google DNS-over-HTTPS (`dns.google/resolve`) | Current `A` and `CNAME` DNS resolution state (`NOERROR`, `NXDOMAIN`) | No |
+| GitHub Public REST API (`api.github.com`) | Account existence, `created_at`, `public_repos`, repository creation/push timestamps (no source cloned or executed) | No |
+| Public official advisories | Ground-truth baseline for NERSI (`fmino.gov.ng`, `fmhapr.gov.ng`) and prior `nfsp.ng` disavowal notices | No |
+
+## 3. Evidence Preservation & Reproducibility
+
+Every raw API response saved under `evidence/raw/` is recorded in `evidence/manifest.json` with:
+- Exact source query URL
+- Collection timestamp (UTC, ISO-8601)
+- HTTP status code and byte size
+- **SHA-256 digest** of the raw bytes
+
+Running `python scripts/build_indicators.py` verifies all SHA-256 hashes before regenerating `indicators.csv`. Any tampered or missing file causes the script to fail with a non-zero exit code.
+
+## 4. Analytical Confidence & Link-Attribution Rubric
+
+Inspired by standard intelligence tradecraft, each indicator is scored separately on **classification** and **confidence**:
+
+| Confidence | Criteria |
 | --- | --- |
-| `urlscan.io` public search records | Historical URLs, page titles, scan times, observed destinations and hosting details |
-| RDAP | Domain registration dates, registrar details, nameservers and domain status |
-| Google DNS-over-HTTPS | DNS answers recorded during the collection window |
-| GitHub public API | Public account and repository metadata |
-| Official government pages | Checking the programme details and public warnings about fake registration links |
+| **High** | Corroborated by **2+ independent technical pivots** (e.g., direct `urlscan.io` cross-domain link + RDAP registration cluster, or official government disavowal + DNS/hosting record). |
+| **Medium** | Exact lure-template or title match across historical scans on matching hosting ecosystems, without a direct cross-domain redirect/link record. |
+| **Low** | Single ambiguous signal (e.g., query-string match only, acronym collision, or rate-limited API check). **Never** merged into confirmed campaign counts without stronger evidence. |
 
-The source links and the official NERSI baseline are listed in [`SOURCES.md`](./SOURCES.md).
+### Key Analytical Guardrails Applied
+1. **Shared Hosting != Attribution:** Co-located domains on the same IP (e.g., `102.68.85.213` on AS327813, or Cloudflare/GitHub/Blogspot shared anycast IPs) are **never** attributed to the same operator solely by IP address.
+2. **Wildcard DNS != Live Site:** `NOERROR` responses for `*.github.io` and `*.blogspot.com` resolve to platform wildcard/CNAME infrastructure even after an account or blog is deleted. Platform API or HTTP status checks are required to confirm takedown.
+3. **Registrar Region != Operator Nationality:** Aged domains registered through Chinese registrars are widely resold on global bulk-domain, traffic-arbitrage, and TDS markets. This report documents the registrar cluster as an **infrastructure pattern**, not a geographic attribution claim.
+4. **Rate Limits != Takedowns:** HTTP `403` rate-limit responses from the unauthenticated GitHub API are documented explicitly as *unconfirmed*, never misclassified as `404` account removals.
 
-## How I assessed links
+## 5. Ethics & Harm Minimization
 
-I treated a relationship as stronger when a saved URL scan record showed a source URL and a different destination URL in the same scan. Similar page titles, shared hosting, domain registration dates or matching words were treated as supporting context, not proof of a direct redirect or common ownership.
+- **Defanging:** Suspect domains in narrative prose are defanged where appropriate (`hxxps://`, `[.]`) inside `REPORT.md`; raw machine-readable values remain in `indicators.csv` strictly for defensive ingestion/blocklisting.
+- **No PII:** No victim data, private-individual social profiles, or credentials were collected, requested, or published.
+- **Defensive purpose only:** All outputs are intended for Trust & Safety teams, registrars, hosting abuse desks, fact-checkers, and security practitioners.
 
-I kept separate:
+## 6. Known Limitations
 
-- domains with observed NERSI or OPay relief content;
-- shortener domains recorded as sources for those pages;
-- a separate earlier campaign included for context;
-- unrelated or unconfirmed search matches.
-
-A domain appearing in a search result was not enough on its own to include it as part of the same activity.
-
-## Confidence
-
-- **High:** A relationship is supported by a direct source-to-destination record or by more than one distinct technical observation.
-- **Medium:** The relationship is supported by matching page content, timing or infrastructure, but there is no direct source-to-destination record.
-- **Low / unconfirmed:** The match is based on a single ambiguous signal. It is kept separate from stronger findings.
-
-Confidence applies to the specific relationship described. It does not identify an operator or prove that multiple sites have the same owner.
-
-## Evidence handling
-
-Raw API responses are saved under `evidence/raw/`. The manifest records each file’s source URL, collection time, HTTP status, byte count and SHA-256 digest. Run `python scripts/build_indicators.py` to check the saved digests and rebuild the CSV.
-
-The manifest verifies that the saved files have not changed since the manifest was created. It does not independently prove that the original source data was accurate.
-
-## Important limitations
-
-- A DNS `NOERROR` response does not prove that a website is available or serving the same content. Some platforms use shared or wildcard DNS.
-- An `NXDOMAIN` response only describes the DNS result at the time checked. It does not explain why a name stopped resolving.
-- A GitHub API `403` response can be caused by rate limiting. It is not evidence that an account or repository was removed.
-- Public scan metadata does not show every page interaction or establish whether a form collected credentials or personal information.
-- Shared IP addresses, registrars or hosting providers do not prove common ownership.
-- This work does not attribute the activity to a person, organisation or country.
-
-## Safety
-
-The investigation used public metadata and avoided direct interaction with suspected sites. No victim information, passwords, authentication tokens or private account data were intentionally collected. Domains are defanged in the report. Raw records are retained so that the analysis can be checked against the source captures.
+- `urlscan.io` `/api/v1/result/<uuid>/` returned `HTTP 403` without an API key during collection, preventing automated extraction of full DOM HTML, favicon hashes, and third-party ad-network script IDs (e.g., Monetag/AdSense tags). Future work with an authenticated API key or isolated sandbox would enable code-level template hashing to determine whether the lures perform credential harvesting, WhatsApp chain-sharing, ad-arbitrage redirection, or a hybrid flow.
+- `crt.sh` returned `HTTP 502` on wildcard queries during the collection window; Certificate Transparency correlation is deferred as a recommended follow-up step.
+- Unauthenticated GitHub API calls hit the 60 req/hr limit on the final 3 requests (`ime-wq` re-check and `fg-50k-cash`).

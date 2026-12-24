@@ -1,0 +1,103 @@
+[
+  {
+    "domain": "967f.xyz",
+    "registration": "2026-05-29T02:42:14.0Z",
+    "last_changed": "2026-07-31T07:09:24.0Z",
+    "expiration": "2027-05-29T23:59:59.0Z",
+    "status": [
+      "active"
+    ],
+    "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+    "nameservers": [
+      "louis.ns.cloudflare.com",
+      "mary.ns.cloudflare.com"
+    ]
+  },
+  {
+    "domain": "1r25.xyz",
+    "registration": "2026-06-02T09:02:42.0Z",
+    "last_changed": "2026-06-07T09:07:14.0Z",
+    "expiration": "2027-06-02T23:59:59.0Z",
+    "status": [
+      "active"
+    ],
+    "registrar": "Chengdu West Dimension Digital Technology Co., Ltd.",
+    "nameservers": [
+      "dara.ns.cloudflare.com",
+      "max.ns.cloudflare.com"
+    ]
+  },
+  {
+    "domain": "46rf1.top",
+    "registration": "2026-05-26T06:37:33.0Z",
+    "last_changed": "2026-05-26T06:46:35.0Z",
+    "expiration": "2027-05-26T06:37:33.0Z",
+    "status": [
+      "active"
+    ],
+    "registrar": "\u6210\u90fd\u897f\u7ef4\u6570\u7801\u79d1\u6280\u6709\u9650\u516c\u53f8",
+    "nameservers": [
+      "mario.ns.cloudflare.com.",
+      "sarah.ns.cloudflare.com."
+    ]
+  },
+  {
+    "domain": "h5page.xyz",
+    "registration": "2026-06-04T10:20:13.0Z",
+    "last_changed": "2026-08-05T15:28:43.0Z",
+    "expiration": "2027-06-04T23:59:59.0Z",
+    "status": [
+      "active"
+    ],
+    "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+    "nameservers": [
+      "ram.ns.cloudflare.com",
+      "surina.ns.cloudflare.com"
+    ]
+  },
+  {
+    "domain": "hjxgb.top",
+    "registration": "2026-05-21T06:39:36.0Z",
+    "last_changed": "2026-12-16T02:06:21.0Z",
+    "expiration": "2027-05-21T06:39:36.0Z",
+    "status": [
+      "client transfer prohibited",
+      "client hold"
+    ],
+    "registrar": "\u5408\u80a5\u805a\u540d\u7f51\u7edc\u79d1\u6280\u6709\u9650\u516c\u53f8",
+    "nameservers": [
+      "ns1.domains-hold.com.",
+      "ns2.domains-hold.com."
+    ]
+  },
+  {
+    "domain": "getlnk.site",
+    "registration": "2026-12-02T03:14:19.138Z",
+    "last_changed": "2026-12-07T03:15:33.210Z",
+    "expiration": "2027-12-02T03:14:19.138Z",
+    "status": [
+      "client transfer prohibited"
+    ],
+    "registrar": "Cloudflare, Inc.",
+    "nameservers": [
+      "logan.ns.cloudflare.com",
+      "lilith.ns.cloudflare.com"
+    ]
+  },
+  {
+    "domain": "truly2-ullam26.cfd",
+    "registration": "2026-12-22T02:01:05.0Z",
+    "last_changed": "2026-12-22T02:01:07.0Z",
+    "expiration": "2027-12-22T23:59:59.0Z",
+    "status": [
+      "server transfer prohibited",
+      "client transfer prohibited",
+      "add period"
+    ],
+    "registrar": "Dynadot Inc",
+    "nameservers": [
+      "dylan.ns.cloudflare.com",
+      "novalee.ns.cloudflare.com"
+    ]
+  }
+]

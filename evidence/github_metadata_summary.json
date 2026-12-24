@@ -1,0 +1,62 @@
+[
+  {
+    "user": "ime-wq",
+    "repo": "nersi-fund",
+    "user_exists": true,
+    "user_created_at": "2026-12-17T06:52:51Z",
+    "user_updated_at": "2026-12-17T06:52:51Z",
+    "public_repos": 2,
+    "followers": 0,
+    "repo_exists": false,
+    "repo_created_at": null,
+    "repo_pushed_at": null,
+    "repo_updated_at": null,
+    "repo_default_branch": null,
+    "repo_size_kb": null
+  },
+  {
+    "user": "txt-web333",
+    "repo": "fg",
+    "user_exists": true,
+    "user_created_at": "2026-12-02T12:10:06Z",
+    "user_updated_at": "2026-12-02T12:10:06Z",
+    "public_repos": 7,
+    "followers": 0,
+    "repo_exists": true,
+    "repo_created_at": "2026-12-02T12:11:14Z",
+    "repo_pushed_at": "2026-12-17T17:56:30Z",
+    "repo_updated_at": "2026-12-02T12:12:13Z",
+    "repo_default_branch": "main",
+    "repo_size_kb": 587
+  },
+  {
+    "user": "rehx01",
+    "repo": "nersi",
+    "user_exists": false,
+    "user_created_at": null,
+    "user_updated_at": null,
+    "public_repos": null,
+    "followers": null,
+    "repo_exists": false,
+    "repo_created_at": null,
+    "repo_pushed_at": null,
+    "repo_updated_at": null,
+    "repo_default_branch": null,
+    "repo_size_kb": null
+  },
+  {
+    "user": "texy3",
+    "repo": "fg-50k",
+    "user_exists": false,
+    "user_created_at": null,
+    "user_updated_at": null,
+    "public_repos": null,
+    "followers": null,
+    "repo_exists": false,
+    "repo_created_at": null,
+    "repo_pushed_at": null,
+    "repo_updated_at": null,
+    "repo_default_branch": null,
+    "repo_size_kb": null
+  }
+]

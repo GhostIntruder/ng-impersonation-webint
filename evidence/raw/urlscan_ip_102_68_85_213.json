@@ -1,0 +1,435 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "verifynin.ng"
+        },
+        "page": {
+          "url": "verifynin.ng"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "verifynin.ng",
+        "apexDomain": "verifynin.ng",
+        "time": "2026-11-27T22:21:31.042Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a21f19-529a-75ea-a647-6104217a1c75",
+        "url": "https://verifynin.ng/"
+      },
+      "stats": {
+        "uniqIPs": 14,
+        "uniqCountries": 6,
+        "dataLength": 6723400,
+        "encodedDataLength": 3778726,
+        "requests": 65
+      },
+      "page": {
+        "country": "NG",
+        "server": "Apache",
+        "ip": "102.68.85.213",
+        "apexDomainAgeDays": 2024,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Home Page",
+        "url": "https://verifynin.ng/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 15,
+        "ptr": "server.nfsp.ng",
+        "domainAgeDays": 2024,
+        "tlsValidFrom": "2026-11-12T10:42:06.000Z",
+        "domain": "verifynin.ng",
+        "apexDomain": "verifynin.ng",
+        "asnname": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",
+        "asn": "AS327813",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21f19-529a-75ea-a647-6104217a1c75",
+      "_score": null,
+      "sort": [
+        1795818091042,
+        "01a21f19-529a-75ea-a647-6104217a1c75"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21f19-529a-75ea-a647-6104217a1c75/",
+      "screenshot": "https://urlscan.io/screenshots/01a21f19-529a-75ea-a647-6104217a1c75.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "e-verifyid.co.za"
+        },
+        "page": {
+          "url": "verifyid.co.za"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "e-verifyid.co.za",
+        "apexDomain": "e-verifyid.co.za",
+        "time": "2026-11-27T11:42:46.564Z",
+        "uuid": "01a21cd0-867e-7709-9a24-9b2421eb5a9d",
+        "url": "http://e-verifyid.co.za/",
+        "tags": [
+          "@ecarlesi",
+          "gv"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 4,
+        "dataLength": 2433472,
+        "encodedDataLength": 1294377,
+        "requests": 36
+      },
+      "page": {
+        "country": "ZA",
+        "server": "Apache",
+        "redirected": "off-domain",
+        "ip": "41.72.155.250",
+        "apexDomainAgeDays": 4101,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OmniCheck - Risk Management Platform",
+        "url": "https://verifyid.co.za/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 59,
+        "ptr": "250.155.72.41.reverse.xneelo.net",
+        "domainAgeDays": 4101,
+        "tlsValidFrom": "2026-09-28T15:24:24.000Z",
+        "domain": "verifyid.co.za",
+        "apexDomain": "verifyid.co.za",
+        "asnname": "Xneelo (Pty) Ltd - Xneelo (Pty) Ltd, ZA",
+        "asn": "AS37153",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21cd0-867e-7709-9a24-9b2421eb5a9d",
+      "_score": null,
+      "sort": [
+        1795779766564,
+        "01a21cd0-867e-7709-9a24-9b2421eb5a9d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21cd0-867e-7709-9a24-9b2421eb5a9d/",
+      "screenshot": "https://urlscan.io/screenshots/01a21cd0-867e-7709-9a24-9b2421eb5a9d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "e-verifyid.co.za.nfsp.ng"
+        },
+        "page": {
+          "url": "e-verifyid.co.za.nfsp.ng"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "time": "2026-11-27T11:42:44.956Z",
+        "uuid": "01a21cd0-891e-77fa-946e-af90f105b344",
+        "url": "http://e-verifyid.co.za.nfsp.ng/",
+        "tags": [
+          "@ecarlesi",
+          "gv"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 1198,
+        "encodedDataLength": 1613,
+        "requests": 2
+      },
+      "page": {
+        "country": "NG",
+        "server": "Apache",
+        "redirected": "https-only",
+        "ip": "102.68.85.213",
+        "apexDomainAgeDays": 167,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Index of /",
+        "url": "https://e-verifyid.co.za.nfsp.ng/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 15,
+        "ptr": "server.nfsp.ng",
+        "domainAgeDays": 137,
+        "tlsValidFrom": "2026-11-12T10:42:06.000Z",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "asnname": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",
+        "asn": "AS327813",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21cd0-891e-77fa-946e-af90f105b344",
+      "_score": null,
+      "sort": [
+        1795779764956,
+        "01a21cd0-891e-77fa-946e-af90f105b344"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21cd0-891e-77fa-946e-af90f105b344/",
+      "screenshot": "https://urlscan.io/screenshots/01a21cd0-891e-77fa-946e-af90f105b344.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "e-verifyid.co.za.nfsp.ng/verifynationalID"
+        },
+        "page": {
+          "url": "e-verifyid.co.za.nfsp.ng/verifynationalID"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "time": "2026-11-26T01:49:46.861Z",
+        "uuid": "01a2158b-4fbb-708b-aaa3-a7282c2ff67d",
+        "url": "http://e-verifyid.co.za.nfsp.ng/verifynationalID/",
+        "tags": [
+          "@ecarlesi",
+          "possiblethreat"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 191914,
+        "encodedDataLength": 183999,
+        "requests": 1
+      },
+      "page": {
+        "country": "NG",
+        "server": "Apache",
+        "redirected": "https-only",
+        "ip": "102.68.85.213",
+        "apexDomainAgeDays": 166,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "e-verifyid.co.za.nfsp.ng",
+        "url": "https://e-verifyid.co.za.nfsp.ng/verifynationalID/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 13,
+        "ptr": "server.nfsp.ng",
+        "domainAgeDays": 135,
+        "tlsValidFrom": "2026-11-12T10:42:06.000Z",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "asnname": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",
+        "asn": "AS327813",
+        "tlsIssuer": "YR2",
+        "status": "500"
+      },
+      "labels": [],
+      "_id": "01a2158b-4fbb-708b-aaa3-a7282c2ff67d",
+      "_score": null,
+      "sort": [
+        1795657786861,
+        "01a2158b-4fbb-708b-aaa3-a7282c2ff67d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2158b-4fbb-708b-aaa3-a7282c2ff67d/",
+      "screenshot": "https://urlscan.io/screenshots/01a2158b-4fbb-708b-aaa3-a7282c2ff67d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "e-verifyid.co.za.nfsp.ng/verifynationalID"
+        },
+        "page": {
+          "url": "e-verifyid.co.za.nfsp.ng/verifynationalID"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "time": "2026-11-26T00:52:19.512Z",
+        "uuid": "01a21556-ab4a-7428-9514-c6bd7d033509",
+        "url": "https://e-verifyid.co.za.nfsp.ng/verifynationalID/",
+        "tags": [
+          "@ecarlesi",
+          "possiblethreat"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 191914,
+        "encodedDataLength": 183999,
+        "requests": 1
+      },
+      "page": {
+        "country": "NG",
+        "server": "Apache",
+        "ip": "102.68.85.213",
+        "apexDomainAgeDays": 166,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "e-verifyid.co.za.nfsp.ng",
+        "url": "https://e-verifyid.co.za.nfsp.ng/verifynationalID/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 13,
+        "ptr": "server.nfsp.ng",
+        "domainAgeDays": 135,
+        "tlsValidFrom": "2026-11-12T10:42:06.000Z",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "asnname": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",
+        "asn": "AS327813",
+        "tlsIssuer": "YR2",
+        "status": "500"
+      },
+      "labels": [],
+      "_id": "01a21556-ab4a-7428-9514-c6bd7d033509",
+      "_score": null,
+      "sort": [
+        1795654339512,
+        "01a21556-ab4a-7428-9514-c6bd7d033509"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21556-ab4a-7428-9514-c6bd7d033509/",
+      "screenshot": "https://urlscan.io/screenshots/01a21556-ab4a-7428-9514-c6bd7d033509.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "e-verifyid.co.za"
+        },
+        "page": {
+          "url": "verifyid.co.za"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "e-verifyid.co.za",
+        "apexDomain": "e-verifyid.co.za",
+        "time": "2026-11-25T23:42:35.762Z",
+        "uuid": "01a21516-cfa8-714e-aee1-c478513441bd",
+        "url": "http://e-verifyid.co.za/",
+        "tags": [
+          "@ecarlesi",
+          "gv"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 5,
+        "dataLength": 2433435,
+        "encodedDataLength": 1294920,
+        "requests": 36
+      },
+      "page": {
+        "country": "ZA",
+        "server": "Apache",
+        "redirected": "off-domain",
+        "ip": "41.72.155.250",
+        "apexDomainAgeDays": 4100,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "OmniCheck - Risk Management Platform",
+        "url": "https://verifyid.co.za/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 58,
+        "domainAgeDays": 4100,
+        "tlsValidFrom": "2026-09-28T15:24:24.000Z",
+        "domain": "verifyid.co.za",
+        "apexDomain": "verifyid.co.za",
+        "asnname": "Xneelo (Pty) Ltd - Xneelo (Pty) Ltd, ZA",
+        "asn": "AS37153",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21516-cfa8-714e-aee1-c478513441bd",
+      "_score": null,
+      "sort": [
+        1795650155762,
+        "01a21516-cfa8-714e-aee1-c478513441bd"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21516-cfa8-714e-aee1-c478513441bd/",
+      "screenshot": "https://urlscan.io/screenshots/01a21516-cfa8-714e-aee1-c478513441bd.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "e-verifyid.co.za.nfsp.ng"
+        },
+        "page": {
+          "url": "e-verifyid.co.za.nfsp.ng"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "time": "2026-11-25T23:42:29.245Z",
+        "uuid": "01a21516-c4b1-721a-86be-4dac87cf8ad6",
+        "url": "http://e-verifyid.co.za.nfsp.ng/",
+        "tags": [
+          "@ecarlesi",
+          "gv"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 1198,
+        "encodedDataLength": 1613,
+        "requests": 2
+      },
+      "page": {
+        "country": "NG",
+        "server": "Apache",
+        "redirected": "https-only",
+        "ip": "102.68.85.213",
+        "apexDomainAgeDays": 166,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Index of /",
+        "url": "https://e-verifyid.co.za.nfsp.ng/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 13,
+        "ptr": "server.nfsp.ng",
+        "domainAgeDays": 135,
+        "tlsValidFrom": "2026-11-12T10:42:06.000Z",
+        "domain": "e-verifyid.co.za.nfsp.ng",
+        "apexDomain": "nfsp.ng",
+        "asnname": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",
+        "asn": "AS327813",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21516-c4b1-721a-86be-4dac87cf8ad6",
+      "_score": null,
+      "sort": [
+        1795650149245,
+        "01a21516-c4b1-721a-86be-4dac87cf8ad6"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21516-c4b1-721a-86be-4dac87cf8ad6/",
+      "screenshot": "https://urlscan.io/screenshots/01a21516-c4b1-721a-86be-4dac87cf8ad6.png"
+    }
+  ],
+  "total": 7,
+  "took": 2690,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

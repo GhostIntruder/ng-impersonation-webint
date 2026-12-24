@@ -1,0 +1,349 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-16T16:44:02.331Z",
+        "uuid": "01a27fbd-254b-7463-8dbf-19d67d3c5f95",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 7864540,
+        "encodedDataLength": 5596930,
+        "requests": 39
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 14,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 17,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 14,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27fbd-254b-7463-8dbf-19d67d3c5f95",
+      "_score": null,
+      "sort": [
+        1797439442331,
+        "01a27fbd-254b-7463-8dbf-19d67d3c5f95"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27fbd-254b-7463-8dbf-19d67d3c5f95/",
+      "screenshot": "https://urlscan.io/screenshots/01a27fbd-254b-7463-8dbf-19d67d3c5f95.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-11T18:48:29.452Z",
+        "uuid": "01a2666e-f1c8-74cb-806f-e03f6cc3e76f",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 3,
+        "dataLength": 693593,
+        "encodedDataLength": 155654,
+        "requests": 57
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "2606:50c0:8001::153",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2666e-f1c8-74cb-806f-e03f6cc3e76f",
+      "_score": null,
+      "sort": [
+        1797014909452,
+        "01a2666e-f1c8-74cb-806f-e03f6cc3e76f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2666e-f1c8-74cb-806f-e03f6cc3e76f/",
+      "screenshot": "https://urlscan.io/screenshots/01a2666e-f1c8-74cb-806f-e03f6cc3e76f.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-11T18:43:38.531Z",
+        "uuid": "01a2666a-90f2-76bf-ac79-8d968f458467",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 2,
+        "dataLength": 6021970,
+        "encodedDataLength": 3533751,
+        "requests": 46
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2666a-90f2-76bf-ac79-8d968f458467",
+      "_score": null,
+      "sort": [
+        1797014618531,
+        "01a2666a-90f2-76bf-ac79-8d968f458467"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2666a-90f2-76bf-ac79-8d968f458467/",
+      "screenshot": "https://urlscan.io/screenshots/01a2666a-90f2-76bf-ac79-8d968f458467.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "strlnk.site/nersi-50k-batch2"
+        },
+        "page": {
+          "url": "txt-web333.github.io/fg/nersi-relief-fund"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "strlnk.site",
+        "apexDomain": "strlnk.site",
+        "time": "2026-12-11T18:36:01.975Z",
+        "uuid": "01a26663-e2e4-752a-891a-5e51c20d56b9",
+        "url": "https://strlnk.site/nersi-50k-batch2"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 5977759,
+        "encodedDataLength": 3489552,
+        "requests": 39
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.111.153",
+        "apexDomainAgeDays": 9,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://txt-web333.github.io/fg/nersi-relief-fund/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "ptr": "cdn-185-199-111-153.github.com",
+        "domainAgeDays": 9,
+        "tlsValidFrom": "2026-11-28T23:45:45.000Z",
+        "domain": "txt-web333.github.io",
+        "apexDomain": "txt-web333.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26663-e2e4-752a-891a-5e51c20d56b9",
+      "_score": null,
+      "sort": [
+        1797014161975,
+        "01a26663-e2e4-752a-891a-5e51c20d56b9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26663-e2e4-752a-891a-5e51c20d56b9/",
+      "screenshot": "https://urlscan.io/screenshots/01a26663-e2e4-752a-891a-5e51c20d56b9.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "hrz.s.gy/nersi-batch2-50k-fund"
+        },
+        "page": {
+          "url": "rehx01.github.io/nersi/nersi-relief-fund.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "hrz.s.gy",
+        "apexDomain": "s.gy",
+        "time": "2026-12-03T15:08:13.192Z",
+        "uuid": "01a23c72-b056-76db-a66c-5b0f0185ca5c",
+        "url": "https://hrz.s.gy/nersi-batch2-50k-fund"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 3,
+        "dataLength": 7444685,
+        "encodedDataLength": 3523596,
+        "requests": 38
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 1,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://rehx01.github.io/nersi/nersi-relief-fund.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 63,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "rehx01.github.io",
+        "apexDomain": "rehx01.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23c72-b056-76db-a66c-5b0f0185ca5c",
+      "_score": null,
+      "sort": [
+        1796310493192,
+        "01a23c72-b056-76db-a66c-5b0f0185ca5c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23c72-b056-76db-a66c-5b0f0185ca5c/",
+      "screenshot": "https://urlscan.io/screenshots/01a23c72-b056-76db-a66c-5b0f0185ca5c.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "shrlnk.site/Nersi-Relief"
+        },
+        "page": {
+          "url": "texy3.github.io/fg-50k/nersi-relief-funds.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "shrlnk.site",
+        "apexDomain": "shrlnk.site",
+        "time": "2026-12-01T11:09:29.749Z",
+        "uuid": "01a2314b-6e84-73dc-b411-3c7a64a44aee",
+        "url": "https://shrlnk.site/Nersi-Relief"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 3,
+        "dataLength": 6332046,
+        "encodedDataLength": 2098192,
+        "requests": 42
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.111.153",
+        "apexDomainAgeDays": 26,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://texy3.github.io/fg-50k/nersi-relief-funds.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 61,
+        "ptr": "cdn-185-199-111-153.github.com",
+        "domainAgeDays": 26,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "texy3.github.io",
+        "apexDomain": "texy3.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2314b-6e84-73dc-b411-3c7a64a44aee",
+      "_score": null,
+      "sort": [
+        1796123369749,
+        "01a2314b-6e84-73dc-b411-3c7a64a44aee"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2314b-6e84-73dc-b411-3c7a64a44aee/",
+      "screenshot": "https://urlscan.io/screenshots/01a2314b-6e84-73dc-b411-3c7a64a44aee.png"
+    }
+  ],
+  "total": 6,
+  "took": 85,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

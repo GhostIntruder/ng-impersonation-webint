@@ -1,0 +1,234 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "shrlnk.site/FG-NERSI-N50k"
+        },
+        "page": {
+          "url": "fg-50k-cash.github.io/fg-50k/batch-2.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "shrlnk.site",
+        "apexDomain": "shrlnk.site",
+        "time": "2026-12-01T17:51:43.324Z",
+        "uuid": "01a232bb-bee9-742e-b73e-5efcffdfc408",
+        "url": "https://shrlnk.site/FG-NERSI-N50k"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 3,
+        "dataLength": 1537953,
+        "encodedDataLength": 432292,
+        "requests": 39
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.109.153",
+        "apexDomainAgeDays": 26,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT (Batch B)",
+        "url": "https://fg-50k-cash.github.io/fg-50k/batch-2.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 61,
+        "ptr": "cdn-185-199-109-153.github.com",
+        "domainAgeDays": 26,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "fg-50k-cash.github.io",
+        "apexDomain": "fg-50k-cash.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a232bb-bee9-742e-b73e-5efcffdfc408",
+      "_score": null,
+      "sort": [
+        1796147503324,
+        "01a232bb-bee9-742e-b73e-5efcffdfc408"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a232bb-bee9-742e-b73e-5efcffdfc408/",
+      "screenshot": "https://urlscan.io/screenshots/01a232bb-bee9-742e-b73e-5efcffdfc408.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "shrlnk.site/FG-NERSI-N50k"
+        },
+        "page": {
+          "url": "fg-50k-cash.github.io/fg-50k/batch-2.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "shrlnk.site",
+        "apexDomain": "shrlnk.site",
+        "time": "2026-11-30T19:37:53.343Z",
+        "uuid": "01a22df6-9951-738a-83cb-59cd5f8142c8",
+        "url": "https://shrlnk.site/FG-NERSI-N50k?BATCH_2"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 3,
+        "dataLength": 4700192,
+        "encodedDataLength": 2135722,
+        "requests": 39
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "2606:50c0:8002::153",
+        "apexDomainAgeDays": 25,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "FG NERSI ₦50,000 DISBURSEMENT",
+        "url": "https://fg-50k-cash.github.io/fg-50k/batch-2.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 60,
+        "domainAgeDays": 25,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "fg-50k-cash.github.io",
+        "apexDomain": "fg-50k-cash.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a22df6-9951-738a-83cb-59cd5f8142c8",
+      "_score": null,
+      "sort": [
+        1796067473343,
+        "01a22df6-9951-738a-83cb-59cd5f8142c8"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22df6-9951-738a-83cb-59cd5f8142c8/",
+      "screenshot": "https://urlscan.io/screenshots/01a22df6-9951-738a-83cb-59cd5f8142c8.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "shrlnk.site/FG-50K"
+        },
+        "page": {
+          "url": "fg-50k-cash.github.io"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "shrlnk.site",
+        "apexDomain": "shrlnk.site",
+        "time": "2026-11-28T06:37:27.664Z",
+        "uuid": "01a220df-480e-71a9-9316-d67ac651ee34",
+        "url": "https://shrlnk.site/FG-50K"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 2,
+        "dataLength": 73145,
+        "encodedDataLength": 13566,
+        "requests": 20
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "185.199.110.153",
+        "apexDomainAgeDays": 22,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Site not found · GitHub Pages",
+        "url": "https://fg-50k-cash.github.io/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 58,
+        "ptr": "cdn-185-199-110-153.github.com",
+        "domainAgeDays": 22,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "fg-50k-cash.github.io",
+        "apexDomain": "fg-50k-cash.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a220df-480e-71a9-9316-d67ac651ee34",
+      "_score": null,
+      "sort": [
+        1795847847664,
+        "01a220df-480e-71a9-9316-d67ac651ee34"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a220df-480e-71a9-9316-d67ac651ee34/",
+      "screenshot": "https://urlscan.io/screenshots/01a220df-480e-71a9-9316-d67ac651ee34.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "shrlnk.site/FG-NERSI-N50k"
+        },
+        "page": {
+          "url": "fg-50k-cash.github.io"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "shrlnk.site",
+        "apexDomain": "shrlnk.site",
+        "time": "2026-11-24T15:06:02.695Z",
+        "uuid": "01a20e17-9279-721a-a006-5015c4dca8c9",
+        "url": "https://shrlnk.site/FG-NERSI-N50k?BATCH_2"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 3,
+        "dataLength": 73145,
+        "encodedDataLength": 22057,
+        "requests": 22
+      },
+      "page": {
+        "country": "US",
+        "server": "GitHub.com",
+        "redirected": "off-domain",
+        "ip": "2606:50c0:8002::153",
+        "apexDomainAgeDays": 19,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Site not found · GitHub Pages",
+        "url": "https://fg-50k-cash.github.io/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 54,
+        "domainAgeDays": 19,
+        "tlsValidFrom": "2026-09-30T23:44:46.000Z",
+        "domain": "fg-50k-cash.github.io",
+        "apexDomain": "fg-50k-cash.github.io",
+        "asnname": "FASTLY - Fastly, Inc., US",
+        "asn": "AS54113",
+        "tlsIssuer": "YR1",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a20e17-9279-721a-a006-5015c4dca8c9",
+      "_score": null,
+      "sort": [
+        1795532762695,
+        "01a20e17-9279-721a-a006-5015c4dca8c9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a20e17-9279-721a-a006-5015c4dca8c9/",
+      "screenshot": "https://urlscan.io/screenshots/01a20e17-9279-721a-a006-5015c4dca8c9.png"
+    }
+  ],
+  "total": 4,
+  "took": 151,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

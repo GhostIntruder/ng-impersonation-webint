@@ -1,0 +1,249 @@
+[
+  {
+    "domain": "e-verifyid.co.za.nfsp.ng",
+    "A": null,
+    "status_code": 3,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "fg-nersi-batch-50k-transfer.blogspot.com",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "142.251.39.193"
+    ],
+    "cname": [
+      "blogspot.l.googleusercontent.com."
+    ]
+  },
+  {
+    "domain": "fg-nersi.pages.dev",
+    "A": null,
+    "status_code": 3,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "fgn-nersi.pages.dev",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "172.66.45.18",
+      "172.66.46.238"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "getlnk.site",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "104.21.76.161",
+      "172.67.197.118"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "ime-wq.github.io",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "185.199.108.153",
+      "185.199.110.153",
+      "185.199.111.153",
+      "185.199.109.153"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi-50k-2.pages.dev",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "188.114.96.5",
+      "188.114.97.5"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi-50k.pages.dev",
+    "A": null,
+    "status_code": 3,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "nersi-ai.com",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "188.114.96.5",
+      "188.114.97.5"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi-batch-2.pages.dev",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "172.66.47.41",
+      "172.66.44.215"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi-fg-transfer.blogspot.com",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "142.251.39.193"
+    ],
+    "cname": [
+      "blogspot.l.googleusercontent.com."
+    ]
+  },
+  {
+    "domain": "nersi-nig.pages.dev",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "188.114.97.12",
+      "188.114.96.12"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi.1r25.xyz",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "104.21.74.239",
+      "172.67.164.164"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi.46rf1.top",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "104.21.32.1",
+      "104.21.16.1"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi.h5page.xyz",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "188.114.97.5",
+      "188.114.96.5"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "nersi.hjxgb.top",
+    "A": null,
+    "status_code": 3,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "nersi.pages.dev",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "172.66.44.229",
+      "172.66.47.27"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "online-nersi-fg-50k.blogspot.com",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "142.251.39.193"
+    ],
+    "cname": [
+      "blogspot.l.googleusercontent.com."
+    ]
+  },
+  {
+    "domain": "opaycashrelief.pages.dev",
+    "A": null,
+    "status_code": 3,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "opayrelief.967f.xyz",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "188.114.97.2",
+      "188.114.96.2"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "opayrelieffund.pages.dev",
+    "A": null,
+    "status_code": 3,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "rehx01.github.io",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "185.199.111.153",
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "texy3.github.io",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153",
+      "185.199.111.153"
+    ],
+    "cname": []
+  },
+  {
+    "domain": "truly1-iure21.cfd",
+    "A": null,
+    "status_code": 3,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "truly2-ullam26.cfd",
+    "A": null,
+    "status_code": 0,
+    "answers": [],
+    "cname": []
+  },
+  {
+    "domain": "txt-web333.github.io",
+    "A": null,
+    "status_code": 0,
+    "answers": [
+      "185.199.111.153",
+      "185.199.108.153",
+      "185.199.109.153",
+      "185.199.110.153"
+    ],
+    "cname": []
+  }
+]
